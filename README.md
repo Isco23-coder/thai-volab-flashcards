@@ -7,7 +7,7 @@ Android flashcard app for everyday Thai vocabulary, with tones front and centre.
 - **Swipe** right for "got it", left for "still learning". Spaced repetition brings words back at growing intervals.
 - **Listen** mode plays words aloud (Thai, then optionally the English), for shadowing.
 - **Topics**: study or browse a topic, search all words, tap to hear.
-- Sound uses the phone's text-to-speech. If silent: Android Settings > Text-to-speech > install the Thai voice.
+- Sound uses Android's built-in text-to-speech (native plugin). If a card is silent, tap the message that appears to install the Thai voice, or go to Android Settings > Text-to-speech > install Thai.
 
 ## Install
 Download `releases/thai-vocab.apk` to your Android phone and open it (allow "install unknown apps" for your browser/files app when asked). It is a debug-signed build.

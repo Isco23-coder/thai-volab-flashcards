@@ -39,7 +39,7 @@
     return s.map(function (x, i) { return '<span class="t-' + w.t[i] + '">' + x + '</span>'; }).join('<span class="sep">-</span>');
   }
   function thSize(w) { var n = w.th.length; return n <= 3 ? 84 : n <= 6 ? 62 : n <= 10 ? 44 : 32; }
-  function toast(m) { var t = $('toast'); t.textContent = m; t.hidden = false; clearTimeout(toast.h); toast.h = setTimeout(function () { t.hidden = true; }, 3200); }
+  function toast(m) { var t = $('toast'); if (!/Tap here/.test(m)) t.onclick = null; t.textContent = m; t.hidden = false; clearTimeout(toast.h); toast.h = setTimeout(function () { t.hidden = true; }, 3200); }
 
   // ---------- speech ----------
   var voice = null, hasTTS = 'speechSynthesis' in window;
@@ -50,15 +50,38 @@
   }
   if (hasTTS) { pickVoice(); speechSynthesis.onvoiceschanged = pickVoice; }
   var warned = false;
+  var NTTS = window.Capacitor && window.Capacitor.Plugins && window.Capacitor.Plugins.TextToSpeech;
+  var thOK = null, seq = 0;
+  function installHint(msg) {
+    var t = $('toast'); t.onclick = function () { t.hidden = true; try { NTTS.openInstall(); } catch (e) {} };
+    toast(msg + ' Tap here to install.');
+  }
+  async function nativeSpeak(text, lang, rate) {
+    if (lang !== 'en-US') {
+      if (thOK === null) {
+        try { thOK = !!(await NTTS.isLanguageSupported({ lang: 'th-TH' })).supported; } catch (e) { thOK = false; }
+      }
+      if (!thOK) { if (!warned) { installHint('No Thai voice installed.'); warned = true; } return; }
+    }
+    var mine = ++seq;
+    try {
+      await NTTS.speak({ text: text, lang: lang, rate: rate || S.rate, pitch: 1.0, volume: 1.0, category: 'ambient', queueStrategy: 0 });
+    } catch (e) {
+      if (mine !== seq) return;
+      if (!warned) { installHint('Could not play sound (' + (e && e.message ? e.message : 'speech engine error') + ').'); warned = true; }
+    }
+  }
   function speak(text, lang, rate) {
+    lang = lang || 'th-TH';
+    if (NTTS) return nativeSpeak(text, lang, rate);
     return new Promise(function (res) {
-      if (!hasTTS) { if (!warned) { toast('Speech is not available on this device'); warned = true; } return res(); }
+      if (!hasTTS) { if (!warned) { toast('Speech is not available in this browser'); warned = true; } return res(); }
       var th = lang !== 'en-US';
       if (th && !voice) pickVoice();
-      if (th && !voice && !warned) { toast('No Thai voice found. Android Settings > Text-to-speech > install Thai.'); warned = true; }
+      if (th && !voice && !warned) { toast('No Thai voice found on this device.'); warned = true; }
       try { speechSynthesis.cancel(); } catch (e) {}
       var u = new SpeechSynthesisUtterance(text);
-      u.lang = lang || 'th-TH'; if (th && voice) u.voice = voice;
+      u.lang = lang; if (th && voice) u.voice = voice;
       u.rate = rate || S.rate;
       var done = false, fin = function () { if (!done) { done = true; res(); } };
       u.onend = fin; u.onerror = fin;
@@ -196,7 +219,7 @@
       L.i = (L.i + 1) % L.list.length; renderListen();
     }
   }
-  function listenStop() { L.playing = false; L.token++; try { speechSynthesis.cancel(); } catch (e) {} }
+  function listenStop() { L.playing = false; L.token++; try { seq++; if (NTTS) NTTS.stop(); else speechSynthesis.cancel(); } catch (e) {} }
   $('lPlay').onclick = function () { if (L.playing) { listenStop(); renderListen(); } else listenLoop(); };
   function step(d) {
     var was = L.playing; listenStop();
