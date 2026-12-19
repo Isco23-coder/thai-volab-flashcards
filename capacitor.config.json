@@ -1,0 +1,7 @@
+{
+  "appId": "com.thaivocab.flashcards",
+  "appName": "Thai Vocab",
+  "webDir": "www",
+  "backgroundColor": "#16131f",
+  "android": { "backgroundColor": "#16131f" }
+}

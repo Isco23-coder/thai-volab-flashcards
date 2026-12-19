@@ -1,0 +1,782 @@
+# Greetings & politeness
+*สวัสดี|sà-wàt-dii|hello / goodbye
+ขอบ/คุณ|kàwp-kun|thank you
+ขอบ/คุณ/มาก|kàwp-kun-mâak|thank you very much
+ขอบ/ใจ|kàwp-jai|thanks (casual)
+ขอ/โทษ|kǎw-tôot|sorry / excuse me
+โทษ/ที|tôot-tii|sorry (casual)
+ไม่/เป็น/ไร|mâi-bpen-rai|never mind / you're welcome
+ยิน/ดี/ต้อน/รับ|yin-dii-dtâwn-ráp|welcome
+ยิน/ดี/ที่/ได้/รู้/จัก|yin-dii-tîi-dâai-rúu-jàk|nice to meet you
+ยิน/ดี/ด้วย|yin-dii-dûai|congratulations
+ลา/ก่อน|laa-gàwn|goodbye
+โชค/ดี|chôok-dii|good luck
+ส/บาย/ดี|sà-baai-dii|fine / well
+ส/บาย/ดี/ไหม|sà-baai-dii-mǎi|how are you?
+*ราตรีสวัสดิ์|raa-dtrii-sà-wàt|good night
+ครับ|kráp|polite particle (male)
+ค่ะ|kâ|polite particle (female, statement)
+คะ|ká|polite particle (female, question)
+นะ|ná|softener ("okay?", "please")
+ใช่|châi|yes / correct
+ไม่|mâi|no / not
+ไม่/ใช่|mâi-châi|is not / no
+ได้|dâai|can / get / okay
+ไม่/ได้|mâi-dâai|cannot
+ไหม|mǎi|question particle
+เหรอ|rǒe|really? (question)
+หรอก|ràwk|(softens a negative)
+สิ|sì|(urging) go on
+เถอะ|thòe|let's / please do
+*กรุณา|gà-rú-naa|please (formal)
+เชิญ|choen|please (go ahead) / invite
+ขอ|kǎw|to ask for
+ขอ/ถาม|kǎw-thǎam|may I ask
+เจอ|joe|to meet / find
+เจอ/กัน|joe-gan|see you
+ช่วย|chûai|help
+ช่วย/ด้วย|chûai-dûai|help! / please help
+โอ/เค|oo-kee|OK
+ได้/เลย|dâai-loei|sure / go ahead
+ไม่/เอา|mâi-ao|no thanks
+ระ/วัง|rá-wang|be careful
+อย่า|yàa|don't
+อย่า/ลืม|yàa-luuem|don't forget
+ห้าม|hâam|forbidden
+เข้า/ใจ|kâo-jai|understand
+ไม่/เข้า/ใจ|mâi-kâo-jai|don't understand
+รู้|rúu|know
+ไม่/รู้|mâi-rúu|don't know
+รู้/แล้ว|rúu-láew|already know
+อีก/ครั้ง|ìik-kráng|once more
+สัก/ครู่|sàk-krûu|a moment
+รอ|raw|wait
+ลอง|lawng|try
+# Pronouns & questions
+ฉัน|chǎn|I (neutral / female)
+ผม|pǒm|I (male)
+เรา|rao|we / I (casual)
+คุณ|kun|you
+เขา|kǎo|he / she / they
+มัน|man|it
+เธอ|thoe|you / she (casual)
+ท่าน|thâan|you / he / she (respectful)
+หนู|nǔu|I / you (child, or to elders)
+พวก/เรา|pûak-rao|we (group)
+พวก/เขา|pûak-kǎo|they
+ตัว/เอง|dtua-eeng|oneself
+ใคร|krai|who
+อะ/ไร|à-rai|what
+ที่/ไหน|tîi-nǎi|where
+เมื่อ/ไหร่|mûea-rài|when
+ทำ/ไม|tam-mai|why
+อย่าง/ไร|yàang-rai|how
+ยัง/ไง|yang-ngai|how (casual)
+เท่า/ไหร่|tâo-rài|how much
+กี่|gìi|how many
+ไหน|nǎi|which
+นี่|nîi|this (one)
+นั่น|nân|that (one)
+โน่น|nôon|that (one over there)
+นี้|níi|this (before noun)
+นั้น|nán|that (before noun)
+ที่/นี่|tîi-nîi|here
+ที่/นั่น|tîi-nân|there
+ทั้ง/หมด|tháng-mòt|all
+บาง|baang|some
+หลาย|lǎai|many / several
+ทุก|thúk|every
+อื่น|ùuen|other
+# Numbers & quantity
+ศูนย์|sǔun|zero
+หนึ่ง|nùeng|one
+สอง|sǎawng|two
+สาม|sǎam|three
+สี่|sìi|four
+ห้า|hâa|five
+หก|hòk|six
+เจ็ด|jèt|seven
+แปด|bpàet|eight
+เก้า|gâo|nine
+สิบ|sìp|ten
+สิบ/เอ็ด|sìp-èt|eleven
+สิบ/สอง|sìp-sǎawng|twelve
+ยี่/สิบ|yîi-sìp|twenty
+ยี่/สิบ/เอ็ด|yîi-sìp-èt|twenty-one
+สาม/สิบ|sǎam-sìp|thirty
+สี่/สิบ|sìi-sìp|forty
+ห้า/สิบ|hâa-sìp|fifty
+ร้อย|ráwy|hundred
+พัน|phan|thousand
+หมื่น|mùuen|ten thousand
+แสน|sǎaen|hundred thousand
+ล้าน|láan|million
+ครึ่ง|khrûeng|half
+ที่/หนึ่ง|tîi-nùeng|first
+นิด/หน่อย|nít-nàwy|a little
+มาก|mâak|very / a lot
+น้อย|náwy|few / little
+เยอะ|yé|a lot (casual)
+ทั้ง/สอง|tháng-sǎawng|both
+คู่|khûu|pair / couple
+ครั้ง|kráng|time (occasion)
+อัน|an|piece (general classifier)
+ตัว|dtua|body / animal classifier
+คน|kon|person
+ชิ้น|chín|piece (of food)
+แก้ว|gâew|glass
+ขวด|khùat|bottle
+จาน|jaan|plate
+ถ้วย|thûai|cup
+ชาม|chaam|bowl
+กล่อง|glàwng|box
+ถุง|thǔng|bag
+เล่ม|lêm|book classifier
+คัน|khan|vehicle classifier
+หลัง|lǎng|house classifier / back / after
+ชุด|chút|set / outfit
+# Food & drink
+อา/หาร|aa-hǎan|food
+ข้าว|khâao|rice / meal
+ข้าว/ผัด|khâao-phàt|fried rice
+ข้าว/เหนียว|khâao-nǐao|sticky rice
+น้ำ|náam|water
+น้ำ/เปล่า|náam-bplàao|plain water
+น้ำ/แข็ง|náam-khǎeng|ice
+น้ำ/ส้ม|náam-sôm|orange juice
+นม|nom|milk
+กา/แฟ|gaa-fae|coffee
+ชา|chaa|tea
+เบียร์|bia|beer
+เหล้า|lâo|liquor
+ไวน์|wai|wine
+น้ำ/อัด/ลม|náam-àt-lom|soda
+ไข่|khài|egg
+ไก่|gài|chicken
+หมู|mǔu|pork
+เนื้อ|núea|meat / beef
+ปลา|bplaa|fish
+กุ้ง|gûng|shrimp
+ปู|bpuu|crab
+ปลา/หมึก|bplaa-mùek|squid
+ผัก|phàk|vegetable
+*ผลไม้|phǒn-lá-máai|fruit
+กล้วย|glûai|banana
+ส้ม|sôm|orange
+แตง/โม|dtaeng-moo|watermelon
+มะ/ม่วง|má-mûang|mango
+สับ/ปะ/รด|sàp-bpà-rót|pineapple
+มะ/พร้าว|má-phráao|coconut
+มะ/ละ/กอ|má-lá-gaw|papaya
+ทุ/เรียน|thú-rian|durian
+แอป/เปิ้ล|àep-bpôen|apple
+มะ/นาว|má-naao|lime
+มะ/เขือ/เทศ|má-khǔea-thêet|tomato
+หัว/หอม|hǔa-hǎwm|onion
+กระ/เทียม|grà-thiam|garlic
+พริก|phrík|chili
+เกลือ|gluea|salt
+น้ำ/ตาล|náam-dtaan|sugar
+น้ำ/มัน|náam-man|oil
+น้ำ/ปลา|náam-bplaa|fish sauce
+น้ำ/พริก|náam-phrík|chili sauce
+น้ำ/จิ้ม|náam-jîm|dipping sauce
+ซอส|sâwt|sauce
+*ขนม|khà-nǒm|snack / sweets
+*ขนมปัง|khà-nǒm-bpang|bread
+เค้ก|kéek|cake
+ซุป|súp|soup
+ต้ม|dtôm|boil
+ต้ม/ยำ|dtôm-yam|tom yum soup
+ผัด|phàt|stir-fry
+ผัด/ไทย|phàt-thai|pad thai
+ทอด|thâwt|deep-fry
+ย่าง|yâang|grill
+นึ่ง|nûeng|steam
+ส้ม/ตำ|sôm-dtam|papaya salad
+ยำ|yam|spicy salad
+แกง|gaeng|curry
+ก๋วย/เตี๋ยว|gǔai-dtǐao|noodles
+เส้น|sên|noodle strand
+บะ/หมี่|bà-mìi|egg noodles
+เส้น/เล็ก|sên-lék|thin rice noodles
+เส้น/ใหญ่|sên-yài|wide rice noodles
+ไส้/กรอก|sâi-gràwk|sausage
+ถั่ว|thùa|bean / nut
+เต้า/หู้|dtâo-hûu|tofu
+ข้าว/โพด|khâao-phôot|corn
+มัน/ฝ/รั่ง|man-fà-râng|potato
+แตง/กวา|dtaeng-gwaa|cucumber
+กะ/หล่ำ/ปลี|gà-làm-bplii|cabbage
+ผัก/ชี|phàk-chii|coriander
+ขิง|khǐng|ginger
+ข่า|khàa|galangal
+ตะ/ไคร้|dtà-khrái|lemongrass
+กะ/ทิ|gà-thí|coconut milk
+กะ/ปิ|gà-bpì|shrimp paste
+หวาน|wǎan|sweet
+เปรี้ยว|bprîao|sour
+เค็ม|khem|salty
+เผ็ด|phèt|spicy
+ขม|khǒm|bitter
+จืด|jùuet|bland
+อ/ร่อย|à-râwy|delicious
+หิว|hǐu|hungry
+อิ่ม|ìm|full
+หิว/น้ำ|hǐu-náam|thirsty
+กิน|gin|eat
+ทาน|thaan|eat (polite)
+ดื่ม|dùuem|drink
+สั่ง|sàng|order
+เม/นู|mee-nuu|menu
+*เช็คบิล|chék-bin|bill, please
+รา/คา|raa-khaa|price
+ร้าน/อา/หาร|ráan-aa-hǎan|restaurant
+ช้อน|cháwn|spoon
+ส้อม|sâwm|fork
+ตะ/เกียบ|dtà-gìap|chopsticks
+หลอด|làwt|straw
+ร้อน|ráwn|hot
+เย็น|yen|cold / evening
+อุ่น|ùn|warm
+ใส่|sài|put in / wear
+ไม่/ใส่|mâi-sài|don't add
+ไม่/เผ็ด|mâi-phèt|not spicy
+ห่อ/กลับ/บ้าน|hàw-glàp-bâan|take away
+*พิซซ่า|phít-sâa|pizza
+# Daily verbs
+ไป|bpai|go
+มา|maa|come
+นอน|nawn|sleep / lie down
+ตื่น|dtùuen|wake up
+อาบ/น้ำ|àap-náam|take a bath / shower
+แปรง/ฟัน|bpraeng-fan|brush teeth
+ล้าง|láang|wash
+ซัก|sák|wash (clothes)
+ทำ|tam|do / make
+ทำ/งาน|tam-ngaan|work
+เรียน|rian|study
+อ่าน|àan|read
+เขียน|khǐan|write
+พูด|phûut|speak
+คุย|khui|chat
+ฟัง|fang|listen
+ดู|duu|watch / look
+เห็น|hěn|see
+มอง|mawng|look at
+หา|hǎa|look for
+ให้|hâi|give
+เอา|ao|take / want
+เอา/มา|ao-maa|bring
+พา|phaa|take (someone)
+ซื้อ|súue|buy
+ขาย|khǎai|sell
+จ่าย|jàai|pay
+เปิด|bpòet|open / turn on
+ปิด|bpìt|close / turn off
+นั่ง|nâng|sit
+ยืน|yuuen|stand
+เดิน|doen|walk
+วิ่ง|wîng|run
+ขับ|khàp|drive
+ขี่|khìi|ride
+พัก|phák|rest
+เล่น|lên|play
+ร้อง/เพลง|ráwng-phleeng|sing
+เต้น|dtên|dance
+ชอบ|châwp|like
+ไม่/ชอบ|mâi-châwp|dislike
+รัก|rák|love
+เกลียด|glìat|hate
+อยาก|yàak|want
+ต้อง|dtâwng|must
+ต้อง/การ|dtâwng-gaan|need / want
+ควร|khuan|should
+เป็น|bpen|be / know how to
+อยู่|yùu|live / be at
+มี|mii|have
+ไม่/มี|mâi-mii|don't have
+คิด|khít|think
+จำ|jam|remember
+ลืม|luuem|forget
+บอก|bàwk|tell
+ถาม|thǎam|ask
+ตอบ|dtàwp|answer
+เรียก|rîak|call
+โทร|thoo|phone / call
+ส่ง|sòng|send
+รับ|ráp|receive
+ใช้|chái|use
+เก็บ|gèp|keep / pick up
+วาง|waang|put down
+ถือ|thǔue|hold / carry
+เที่ยว|thîao|travel / go out
+กลับ|glàp|return
+ถึง|thǔeng|arrive
+ออก|àwk|go out
+เข้า|kâo|enter
+ขึ้น|khûen|go up / board
+ลง|long|go down / get off
+เลี้ยว|líao|turn
+หยุด|yùt|stop
+จอด|jàwt|park
+เริ่ม|rôem|start
+*เสร็จ|sèt|finish
+หลับ|làp|fall asleep
+ฝัน|fǎn|dream
+ร้อง/ไห้|ráwng-hâi|cry
+หัว/เราะ|hǔa-ró|laugh
+ยิ้ม|yím|smile
+ป่วย|bpùai|be sick
+เจ็บ|jèp|hurt
+ปวด|bpùat|ache
+หาย|hǎai|recover / disappear
+เหนื่อย|nùeay|tired
+ง่วง|ngûang|sleepy
+ยุ่ง|yûng|busy
+ว่าง|wâang|free / empty
+# Adjectives & descriptions
+ดี|dii|good
+ไม่/ดี|mâi-dii|bad
+เก่ง|gèng|skilled / clever
+สวย|sǔai|beautiful
+หล่อ|làw|handsome
+น่า/รัก|nâa-rák|cute
+ใหญ่|yài|big
+เล็ก|lék|small
+ยาว|yaao|long
+สั้น|sân|short (length)
+สูง|sǔung|tall / high
+ต่ำ|dtàm|low
+เตี้ย|dtîa|short (height)
+หนัก|nàk|heavy
+เบา|bao|light
+ใหม่|mài|new
+เก่า|gào|old (things)
+แก่|gàae|old (people)
+หนุ่ม|nùm|young (man)
+สาว|sǎao|young (woman)
+หนาว|nǎao|cold (weather)
+แพง|phaeng|expensive
+ถูก|thùuk|cheap / correct
+ง่าย|ngâai|easy
+ยาก|yâak|difficult
+เร็ว|reo|fast
+ช้า|cháa|slow
+ใกล้|glâi|near
+ไกล|glai|far
+สะ/อาด|sà-àat|clean
+*สกปรก|sòk-gà-bpròk|dirty
+เต็ม|dtem|full
+ดัง|dang|loud
+เงียบ|ngîap|quiet
+*สนุก|sà-nùk|fun
+น่า/เบื่อ|nâa-bùea|boring
+เศร้า|sâo|sad
+โกรธ|gròot|angry
+กลัว|glua|afraid
+ตื่น/เต้น|dtùuen-dtên|excited
+อาย|aai|shy
+รำ/คาญ|ram-khaan|annoyed
+เครียด|khrîat|stressed
+ส/บาย|sà-baai|comfortable
+เหมือน|mǔean|like / similar
+เหมือน/กัน|mǔean-gan|the same
+ต่าง|dtàang|different
+จริง|jing|true / real
+ผิด|phìt|wrong
+สำ/คัญ|sǎm-khan|important
+พิ/เศษ|phí-sèet|special
+แปลก|bplàaek|strange
+รวย|ruai|rich
+จน|jon|poor
+*ขยัน|khà-yǎn|hard-working
+ขี้/เกียจ|khîi-gìat|lazy
+ใจ/ดี|jai-dii|kind
+ใจ/ร้อน|jai-ráwn|impatient
+ใจ/เย็น|jai-yen|calm
+อ้วน|âuan|fat
+ผอม|phǎwm|thin
+แข็ง/แรง|khǎeng-raeng|strong
+อ่อน/แอ|àwn-ae|weak
+ดี/ใจ|dii-jai|happy
+เสีย/ใจ|sǐa-jai|sad / sorry
+ตก/ใจ|dtòk-jai|startled
+ห่วง|hùang|worry about
+คิด/ถึง|khít-thǔeng|miss (someone)
+สง/สัย|sǒng-sǎi|doubt / wonder
+สง/สาร|sǒng-sǎan|pity
+# Colours
+สี|sǐi|colour
+แดง|daeng|red
+เขียว|khǐao|green
+น้ำ/เงิน|náam-ngoen|blue
+ฟ้า|fáa|light blue / sky
+เหลือง|lǔueang|yellow
+ดำ|dam|black
+ขาว|khǎao|white
+ชม/พู|chom-phuu|pink
+ม่วง|mûang|purple
+น้ำ/ตาล|náam-dtaan|brown
+เทา|thao|grey
+ทอง|thawng|gold
+เงิน|ngoen|silver / money
+# Time & days
+เว/ลา|wee-laa|time
+วัน|wan|day
+วัน/นี้|wan-níi|today
+พรุ่ง/นี้|phrûng-níi|tomorrow
+เมื่อ/วาน|mûea-waan|yesterday
+เช้า|cháao|morning
+สาย|sǎai|late morning
+เที่ยง|thîang|noon
+บ่าย|bàai|afternoon
+ค่ำ|khâm|dusk / night
+คืน|khuuen|night
+เที่ยง/คืน|thîang-khuuen|midnight
+ตอน/เช้า|dtawn-cháao|in the morning
+ตอน/เย็น|dtawn-yen|in the evening
+ชั่ว/โมง|chûa-moong|hour / o'clock
+นา/ที|naa-thii|minute
+วิ/นา/ที|wí-naa-thii|second
+อา/ทิตย์|aa-thít|week / Sunday
+เดือน|duean|month
+ปี|bpii|year
+ปี/ที่/แล้ว|bpii-tîi-láew|last year
+เมื่อ/คืน|mûea-khuuen|last night
+วัน/ที่|wan-thîi|date
+วัน/เกิด|wan-gòet|birthday
+วัน/หยุด|wan-yùt|holiday
+*วันจันทร์|wan-jan|Monday
+วัน/อัง/คาร|wan-ang-khaan|Tuesday
+วัน/พุธ|wan-phút|Wednesday
+*วันพฤหัส|wan-phá-rúe-hàt|Thursday
+*วันศุกร์|wan-sùk|Friday
+วัน/เสาร์|wan-sǎo|Saturday
+วัน/อา/ทิตย์|wan-aa-thít|Sunday
+ตอน/นี้|dtawn-níi|now
+เดี๋ยว|dǐao|in a moment
+เดี๋ยว/นี้|dǐao-níi|right now
+เมื่อ/กี้|mûea-gîi|a moment ago
+บ่อย|bàwy|often
+บาง/ครั้ง|baang-kráng|sometimes
+เคย|khoei|have ever
+ไม่/เคย|mâi-khoei|never
+ก่อน|gàwn|before
+แล้ว|láew|already / then
+ยัง|yang|still / yet
+กำ/ลัง|gam-lang|in the middle of (doing)
+จะ|jà|will
+*ตลอด|dtà-làwt|always / throughout
+ทุก/วัน|thúk-wan|every day
+ทุก/คน|thúk-kon|everyone
+อา/ทิตย์/หน้า|aa-thít-nâa|next week
+# Weather & nature
+ฝน|fǒn|rain
+ฝน/ตก|fǒn-dtòk|it's raining
+หน้า/ร้อน|nâa-ráwn|summer
+หน้า/ฝน|nâa-fǒn|rainy season
+หน้า/หนาว|nâa-nǎao|cool season
+อา/กาศ|aa-gàat|weather / air
+แดด|dàaet|sunshine
+ลม|lom|wind
+เมฆ|mêek|cloud
+พา/ยุ|phaa-yú|storm
+ท้อง/ฟ้า|tháwng-fáa|sky
+ดาว|daao|star
+ทะ/เล|thá-lee|sea
+ภู/เขา|phuu-khǎo|mountain
+แม่/น้ำ|mâe-náam|river
+ต้น/ไม้|dtôn-máai|tree
+ดอก/ไม้|dàwk-máai|flower
+หญ้า|yâa|grass
+เกาะ|gàw|island
+หาด|hàat|beach
+น้ำ/ตก|náam-dtòk|waterfall
+สวน|sǔan|garden
+# Animals
+*สัตว์|sàt|animal
+หมา|mǎa|dog
+แมว|maeo|cat
+นก|nók|bird
+ช้าง|cháang|elephant
+ม้า|máa|horse
+วัว|wua|cow
+ควาย|khwaai|buffalo
+เป็ด|bpèt|duck
+งู|nguu|snake
+ลิง|ling|monkey
+หนู|nǔu|mouse / rat
+ยุง|yung|mosquito
+มด|mót|ant
+จิ้ง/จก|jîng-jòk|house gecko
+ตุ๊ก/แก|dtúk-gae|tokay gecko
+# Body & health
+หัว|hǔa|head
+ผม|phǒm|hair
+หน้า|nâa|face / front
+ตา|dtaa|eye
+หู|hǔu|ear
+*จมูก|jà-mùuk|nose
+ปาก|bpàak|mouth
+ฟัน|fan|tooth
+ลิ้น|lín|tongue
+คอ|khaw|neck / throat
+ไหล่|lài|shoulder
+แขน|khǎaen|arm
+มือ|muue|hand
+นิ้ว|níu|finger
+เล็บ|lép|nail
+อก|òk|chest
+ท้อง|tháwng|stomach
+เอว|eeo|waist
+ขา|khǎa|leg
+เข่า|khào|knee
+เท้า|tháo|foot
+ผิว|phǐu|skin
+กระ/ดูก|grà-dùuk|bone
+เลือด|lûueat|blood
+หัว/ใจ|hǔa-jai|heart
+ปอด|bpàwt|lung
+ยา|yaa|medicine
+โรง/พ/ยา/บาล|roong-phá-yaa-baan|hospital
+ร้าน/ขาย/ยา|ráan-khǎai-yaa|pharmacy
+คลี/นิก|khlii-ník|clinic
+หมอ|mǎw|doctor
+พ/ยา/บาล|phá-yaa-baan|nurse
+ไข้|khâi|fever
+ไอ|ai|cough
+จาม|jaam|sneeze
+น้ำ/มูก|náam-mûuk|runny nose
+ปวด/หัว|bpùat-hǔa|headache
+ปวด/ท้อง|bpùat-tháwng|stomachache
+เจ็บ/คอ|jèp-khaw|sore throat
+ท้อง/เสีย|tháwng-sǐa|diarrhoea
+แพ้|pháe|allergic
+เมา|mao|drunk / carsick
+เวียน/หัว|wian-hǔa|dizzy
+แผล|phlǎae|wound
+หวัด|wàt|a cold
+# Family & people
+ผู้/ชาย|pûu-chaai|man
+ผู้/หญิง|pûu-yǐng|woman
+เด็ก|dèk|child
+ผู้/ใหญ่|pûu-yài|adult
+พ่อ|phâw|father
+แม่|mâe|mother
+ลูก|lûuk|child (offspring)
+ลูก/ชาย|lûuk-chaai|son
+ลูก/สาว|lûuk-sǎao|daughter
+พี่|phîi|older sibling
+พี่/ชาย|phîi-chaai|older brother
+พี่/สาว|phîi-sǎao|older sister
+น้อง|náwng|younger sibling
+น้อง/ชาย|náwng-chaai|younger brother
+น้อง/สาว|náwng-sǎao|younger sister
+ปู่|bpùu|grandfather (father's side)
+ย่า|yâa|grandmother (father's side)
+ตา|dtaa|grandfather (mother's side)
+ยาย|yaai|grandmother (mother's side)
+ลุง|lung|uncle (older)
+ป้า|bpâa|aunt (older)
+น้า|náa|uncle / aunt (mother's younger sibling)
+อา|aa|uncle / aunt (father's younger sibling)
+สา/มี|sǎa-mii|husband
+เมีย|mia|wife (informal)
+แฟน|faen|boyfriend / girlfriend
+เพื่อน|phûean|friend
+ครอบ/ครัว|krâwp-krua|family
+*ญาติ|yâat|relative
+ครู|kruu|teacher
+นัก/เรียน|nák-rian|student
+*ตำรวจ|dtam-rùat|police
+ท/หาร|thá-hǎan|soldier
+เจ้า/หน้า/ที่|jâo-nâa-thîi|official / staff
+เจ้า/นาย|jâo-naai|boss
+เจ้า/ของ|jâo-khǎawng|owner
+ลูก/ค้า|lûuk-kháa|customer
+คน/ขับ/รถ|kon-khàp-rót|driver
+ช่าง|châng|technician
+นัก/ท่อง/เที่ยว|nák-thâwng-thîao|tourist
+คน/ไทย|kon-thai|Thai person
+*ชาวต่างชาติ|chaao-dtàang-châat|foreigner
+ฝ/รั่ง|fà-râng|Westerner
+# Home & objects
+บ้าน|bâan|house / home
+ห้อง|hâwng|room
+ห้อง/นอน|hâwng-nawn|bedroom
+ห้อง/น้ำ|hâwng-náam|bathroom / toilet
+ห้อง/ครัว|hâwng-krua|kitchen
+ประ/ตู|bprà-dtuu|door
+หน้า/ต่าง|nâa-dtàang|window
+โต๊ะ|dtó|table
+เก้า/อี้|gâo-îi|chair
+เตียง|dtiang|bed
+หมอน|mǎwn|pillow
+ผ้า/ห่ม|phâa-hòm|blanket
+ผ้า|phâa|cloth
+ตู้|dtûu|cabinet
+ตู้/เย็น|dtûu-yen|fridge
+พัด/ลม|phát-lom|fan
+แอร์|ae|air conditioner
+ที/วี|thii-wii|TV
+*โทรศัพท์|thoo-rá-sàp|telephone
+มือ/ถือ|muue-thǔue|mobile phone
+กุญ/แจ|gun-jae|key
+ไฟ|fai|fire / light
+ไฟ/ฟ้า|fai-fáa|electricity
+สะ/บู่|sà-bùu|soap
+แปรง/สี/ฟัน|bpraeng-sǐi-fan|toothbrush
+ยา/สี/ฟัน|yaa-sǐi-fan|toothpaste
+ผ้า/เช็ด/ตัว|phâa-chét-dtua|towel
+แชม/พู|chaem-phuu|shampoo
+หวี|wǐi|comb
+ร่ม|rôm|umbrella
+กระ/เป๋า|grà-bpǎo|bag
+กระ/เป๋า/เงิน|grà-bpǎo-ngoen|wallet
+รอง/เท้า|rawng-tháo|shoes
+ถุง/เท้า|thǔng-tháo|socks
+เสื้อ|sûea|shirt
+กาง/เกง|gaang-geeng|trousers
+หมวก|mùak|hat
+แว่น/ตา|wâen-dtaa|glasses
+นา/ฬิ/กา|naa-lí-gaa|watch / clock
+หนัง/สือ|nǎng-sǔue|book
+ปาก/กา|bpàak-gaa|pen
+ดิน/สอ|din-sǎw|pencil
+กระ/ดาษ|grà-dàat|paper
+ยาง/ลบ|yaang-lóp|eraser
+มีด|mîit|knife
+หม้อ|mâw|pot
+กะ/ทะ|gà-thá|frying pan
+ถัง|thǎng|bucket
+*ขยะ|khà-yà|rubbish
+# Places & directions
+ซ้าย|sáai|left
+ขวา|khwǎa|right
+ตรง|dtrong|straight
+ตรง/ไป|dtrong-bpai|go straight
+เลี้ยว/ซ้าย|líao-sáai|turn left
+เลี้ยว/ขวา|líao-khwǎa|turn right
+ข้าง/หน้า|khâang-nâa|in front
+ข้าง/หลัง|khâang-lǎng|behind
+ข้าง/ใน|khâang-nai|inside
+ข้าง/นอก|khâang-nâwk|outside
+ข้าง/บน|khâang-bon|above
+ข้าง/ล่าง|khâang-lâang|below
+ระ/หว่าง|rá-wàang|between
+*ถนน|thà-nǒn|road
+ซอย|sawy|lane / soi
+ทาง|thaang|way / path
+ทาง/แยก|thaang-yâaek|junction
+สี่/แยก|sìi-yâaek|intersection
+สะ/พาน|sà-phaan|bridge
+ไฟ/แดง|fai-daeng|traffic light
+สะ/ถา/นี|sà-thǎa-nii|station
+*สนามบิน|sà-nǎam-bin|airport
+ท่า/เรือ|thâa-ruea|pier
+*รถเมล์|rót-mee|bus
+รถ|rót|vehicle / car
+รถ/ไฟ|rót-fai|train
+รถ/ไฟ/ฟ้า|rót-fai-fáa|BTS skytrain
+รถ/ไฟ/ใต้/ดิน|rót-fai-dtâi-din|MRT subway
+*แท็กซี่|tháek-sîi|taxi
+เรือ|ruea|boat
+เครื่อง/บิน|khrûueang-bin|airplane
+ตั๋ว|dtǔa|ticket
+โรง/แรม|roong-raem|hotel
+ห้อง/พัก|hâwng-phák|hotel room
+ธ/นา/คาร|thá-naa-khaan|bank
+โรง/เรียน|roong-rian|school
+ที่/ทำ/งาน|tîi-tam-ngaan|workplace
+ห้าง|hâang|shopping mall
+*ตลาด|dtà-làat|market
+ร้าน/สะ/ดวก/ซื้อ|ráan-sà-dùak-súue|convenience store
+วัด|wát|temple
+จัง/หวัด|jang-wàt|province
+เมือง|mueang|city / town
+ประ/เทศ|bprà-thêet|country
+ไทย|thai|Thailand
+กรุง/เทพ|grung-thêep|Bangkok
+เชียง/ใหม่|chiang-mài|Chiang Mai
+ภู/เก็ต|phuu-gèt|Phuket
+ญี่/ปุ่น|yîi-bpùn|Japan
+จีน|jiin|China
+เกา/หลี|gao-lǐi|Korea
+อ/เม/ริ/กา|à-mee-rí-gaa|America
+ลาว|laao|Laos
+เวียด/นาม|wîat-naam|Vietnam
+# Shopping & money
+ลด|lót|reduce / discount
+ลด/รา/คา|lót-raa-khaa|discount
+ต่อ/รา/คา|dtàw-raa-khaa|bargain
+ทอน|thawn|give change
+เงิน/ทอน|ngoen-thawn|change (money)
+เงิน/สด|ngoen-sòt|cash
+โอน/เงิน|oon-ngoen|transfer money
+ใบ/เสร็จ|bai-sèt|receipt
+พอ|phaw|enough
+พอ/แล้ว|phaw-láew|that's enough
+เพิ่ม|phôem|add
+ลอง/ได้/ไหม|lawng-dâai-mǎi|can I try?
+มี/ไหม|mii-mǎi|do you have...?
+หมด/แล้ว|mòt-láew|sold out / finished
+ของ|khǎawng|thing / of
+ซื้อ/ของ|súue-khǎawng|go shopping
+ของ/ขวัญ|khǎawng-khwǎn|gift
+ของ/ฝาก|khǎawng-fàak|souvenir
+ของ/แท้|khǎawng-tháe|authentic
+ของ/ปลอม|khǎawng-bplawm|fake
+ฟรี|frii|free
+# Small words & connectors
+อีก|ìik|more / again
+แค่|khâae|only / just
+ด้วย|dûai|also / together
+ด้วย/กัน|dûai-gan|together
+และ|láe|and
+หรือ|rǔue|or
+แต่|dtàe|but
+เพราะ|phráw|because
+เพราะ/ว่า|phráw-wâa|because (that)
+ถ้า|thâa|if
+*ก็|gâw|also / then
+ที่|thîi|that / which / at
+ว่า|wâa|that / say
+กับ|gàp|with
+จาก|jàak|from
+ใน|nai|in
+บน|bon|on / above
+จัง|jang|so (very)
+ไง|ngai|how / (casual particle)
+แน่/นอน|nâe-nawn|definitely
+บาง/ที|baang-thii|maybe
+อาจ/จะ|àat-jà|might
+คง/จะ|khong-jà|probably
+เช่น|chên|for example
+เท่า/นั้น|thâo-nán|only
+เอง|eeng|oneself
+ต่อ|dtàw|continue
+ต่อ/ไป|dtàw-bpai|next / continue
+ล่า/สุด|lâa-sùt|latest
+สุด/ท้าย|sùt-tháai|last / final
+แรก|râaek|first / beginning
+# Language & study
+ภา/ษา|phaa-sǎa|language
+ภา/ษา/ไทย|phaa-sǎa-thai|Thai language
+คำ|kham|word
+คำ/ศัพท์|kham-sàp|vocabulary
+*ประโยค|bprà-yòok|sentence
+ความ/หมาย|khwaam-mǎai|meaning
+เสียง|sǐang|sound / voice
+ตัว/เลข|dtua-lêek|digit
+เลข/ที่|lêek-thîi|number (no.)
+หมาย/เลข|mǎai-lêek|number
+# Safety & emergencies
+*อันตราย|an-dtà-raai|danger
+ปลอด/ภัย|bplàwt-phai|safe
+ฉุก/เฉิน|chùk-chǒen|emergency
+ไฟ/ไหม้|fai-mâi|fire!
+ข/โมย|khà-mooi|thief
+หลง/ทาง|lǒng-thaang|lost (way)
+ทำ/หาย|tam-hǎai|lost (item)
+ไม่/ส/บาย|mâi-sà-baai|unwell

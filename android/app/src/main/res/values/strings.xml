@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Thai Vocab</string>
+    <string name="title_activity_main">Thai Vocab</string>
+    <string name="package_name">com.thaivocab.flashcards</string>
+    <string name="custom_url_scheme">com.thaivocab.flashcards</string>
+</resources>

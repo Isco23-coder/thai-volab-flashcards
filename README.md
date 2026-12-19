@@ -1,1 +1,22 @@
-# thai-volab-flashcards
+# Thai Vocab Flashcards
+
+Android flashcard app for everyday Thai vocabulary, with tones front and centre.
+
+- **764 everyday words** in 18 topics (greetings, food, numbers, getting around, shopping, body, family, time, ...). No daily limit: study as many as you like.
+- **Tone-aware cards**: every syllable is coloured by tone (mid / low / falling / high / rising) with a pitch-contour icon and tone marks in the romanization (à low, â falling, á high, ǎ rising, no mark = mid).
+- **Swipe** right for "got it", left for "still learning". Spaced repetition brings words back at growing intervals.
+- **Listen** mode plays words aloud (Thai, then optionally the English), for shadowing.
+- **Topics**: study or browse a topic, search all words, tap to hear.
+- Sound uses the phone's text-to-speech. If silent: Android Settings > Text-to-speech > install the Thai voice.
+
+## Install
+Download `releases/thai-vocab.apk` to your Android phone and open it (allow "install unknown apps" for your browser/files app when asked). It is a debug-signed build.
+
+## Develop
+```
+npm install
+npm run words        # data/words.txt -> www/words.js, and cross-checks every tone
+ANDROID_HOME=~/android-sdk npm run apk   # builds android/app/build/outputs/apk/debug/app-debug.apk
+```
+Add words in `data/words.txt` as `thai/with/syllable/breaks|rom-a-ni-za-tion|meaning`. The build compares the tone you wrote against the tone the Thai spelling rules predict and lists any disagreement. Prefix a line with `*` for irregular spellings.
+`www/` also runs as a plain web app / PWA.

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#16131f">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="style.css">
+<title>Thai Vocab</title>
+</head>
+<body>
+<div id="app">
+  <header>
+    <div class="topic" id="topicLabel">All topics</div>
+    <div class="right">
+      <button id="autoBtn" class="chip" title="Auto-play sound">🔊 Auto</button>
+      <span id="streak" class="chip hot">🔥 0</span>
+    </div>
+  </header>
+
+  <main>
+    <section id="view-swipe" class="view">
+      <div class="stack" id="stack"></div>
+      <div class="actions">
+        <button id="btnLearn" class="act learn">← Still learning</button>
+        <button id="btnKnow" class="act know">Got it →</button>
+      </div>
+      <div class="count" id="count"></div>
+    </section>
+
+    <section id="view-listen" class="view" hidden>
+      <div class="listen-card" id="listenCard"></div>
+      <div class="ctrl">
+        <button id="lPrev" class="round">⏮</button>
+        <button id="lPlay" class="round big">▶</button>
+        <button id="lNext" class="round">⏭</button>
+      </div>
+      <div class="opts">
+        <label>Speed
+          <select id="lRate"><option value="0.6">Slow</option><option value="0.8" selected>Normal</option><option value="1">Fast</option></select>
+        </label>
+        <label><input type="checkbox" id="lMeaning" checked> Say meaning</label>
+        <label><input type="checkbox" id="lShuffle"> Shuffle</label>
+      </div>
+      <div class="count" id="lCount"></div>
+    </section>
+
+    <section id="view-topics" class="view" hidden>
+      <input id="search" class="search" type="search" placeholder="Search Thai, romanization or English" autocomplete="off">
+      <div id="topicsBody"></div>
+    </section>
+  </main>
+
+  <nav class="tabs">
+    <button data-tab="swipe" class="on"><b>🃏</b>Swipe</button>
+    <button data-tab="listen"><b>🎧</b>Listen</button>
+    <button data-tab="topics"><b>🗂</b>Topics</button>
+  </nav>
+
+  <div id="browse" class="browse" hidden>
+    <div class="bhead"><button id="bBack" class="chip">← Back</button><span id="bTitle"></span></div>
+    <input id="bSearch" class="search" type="search" placeholder="Search" autocomplete="off">
+    <div id="bList" class="blist"></div>
+  </div>
+  <div id="toast" class="toast" hidden></div>
+</div>
+<script src="words.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
