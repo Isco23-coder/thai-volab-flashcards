@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thai Vocab · 3 UI options</title>
+<style>
+  :root{
+    --t-mid:#3b82f6; --t-low:#10b981; --t-fall:#ef4444; --t-high:#f59e0b; --t-rise:#a855f7;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Thai",sans-serif;background:#eceaf3;color:#1d1b27;padding:20px 12px 60px}
+  h1{font-size:20px;text-align:center;margin-bottom:4px}
+  .sub{text-align:center;color:#6b6880;font-size:13px;margin-bottom:24px}
+  .wrap{display:flex;flex-wrap:wrap;gap:28px;justify-content:center}
+  .opt{width:300px}
+  .opt h2{font-size:15px;margin-bottom:2px}
+  .opt p{font-size:12.5px;color:#6b6880;margin-bottom:10px;min-height:48px}
+  .phone{width:300px;height:560px;border-radius:34px;border:8px solid #1d1b27;background:#fff;overflow:hidden;position:relative;display:flex;flex-direction:column;box-shadow:0 12px 30px rgba(0,0,0,.18)}
+  .bar{height:28px;display:flex;justify-content:space-between;align-items:center;padding:0 18px;font-size:11px;font-weight:600}
+  .th{font-family:"Noto Sans Thai","Sarabun",system-ui,sans-serif}
+  .pill{display:inline-block;padding:3px 10px;border-radius:99px;font-size:11px;font-weight:600}
+  .tab{margin-top:auto;display:flex;border-top:1px solid #eee;background:#fff}
+  .tab div{flex:1;text-align:center;padding:9px 0 12px;font-size:10.5px;color:#999}
+  .tab div b{display:block;font-size:17px;font-weight:400}
+  .tab .on{color:#5b3fd1;font-weight:700}
+
+  /* A: classic flip card, light */
+  .A{background:#faf9ff}
+  .A .top{padding:6px 18px;display:flex;justify-content:space-between;font-size:12px;color:#6b6880}
+  .A .prog{height:5px;background:#e7e3f7;border-radius:9px;margin:4px 18px 14px}
+  .A .prog i{display:block;height:100%;width:34%;background:#5b3fd1;border-radius:9px}
+  .A .card{flex:1;margin:0 18px;background:#fff;border-radius:22px;box-shadow:0 6px 20px rgba(91,63,209,.12);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:16px}
+  .A .big{font-size:84px;line-height:1.1}
+  .A .rom{font-size:22px;font-weight:600;color:var(--t-mid)}
+  .A .tap{font-size:11px;color:#aaa;margin-top:10px}
+  .A .spk{width:46px;height:46px;border-radius:50%;background:#efeaff;display:grid;place-items:center;font-size:20px;margin-top:6px}
+  .A .btns{display:flex;gap:8px;padding:14px 18px 10px}
+  .A .btns div{flex:1;text-align:center;padding:11px 0;border-radius:14px;font-size:12px;font-weight:700}
+
+  /* B: dark, swipe stack + tone colour */
+  .B{background:#16131f;color:#f2effa}
+  .B .bar{color:#bbb}
+  .B .hd{padding:4px 18px;display:flex;justify-content:space-between;align-items:center}
+  .B .hd b{font-size:15px}
+  .B .stack{flex:1;position:relative;margin:10px 22px 0}
+  .B .c{position:absolute;inset:0;border-radius:24px;background:#241f33}
+  .B .c.b2{transform:translateY(14px) scale(.94);opacity:.5}
+  .B .c.b1{transform:translateY(7px) scale(.97);opacity:.8}
+  .B .c.top{border:2px solid var(--t-rise);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;transform:rotate(-2deg)}
+  .B .big{font-size:80px;line-height:1.1}
+  .B .rom{font-size:24px;font-weight:700;color:var(--t-rise)}
+  .B .mean{font-size:20px;margin-top:6px}
+  .B .tone{margin-top:8px}
+  .B .wave{display:flex;gap:3px;align-items:center;height:22px;margin-top:8px}
+  .B .wave i{width:4px;background:var(--t-rise);border-radius:3px}
+  .B .hint{display:flex;justify-content:space-between;padding:22px 30px 10px;font-size:12px;color:#aaa}
+  .B .hint span:first-child{color:#f87171}.B .hint span:last-child{color:#4ade80}
+  .B .tab{background:#16131f;border-color:#2a2538}.B .tab .on{color:#c4b5fd}
+
+  /* C: category home + quiz list */
+  .C{background:#fff7ed}
+  .C .hello{padding:6px 18px 0}
+  .C .hello small{color:#9a6b3a;font-size:12px}
+  .C .hello h3{font-size:19px;margin:2px 0 10px}
+  .C .streak{margin:0 18px 12px;background:#ea580c;color:#fff;border-radius:16px;padding:12px 14px;display:flex;justify-content:space-between;align-items:center;font-size:12px}
+  .C .streak b{font-size:20px;display:block}
+  .C .grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:0 18px}
+  .C .g{background:#fff;border-radius:16px;padding:12px;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+  .C .g .e{font-size:24px}
+  .C .g b{display:block;font-size:13px;margin-top:4px}
+  .C .g small{font-size:11px;color:#9a8a7a}
+  .C .g .p{height:4px;background:#f3e5d3;border-radius:9px;margin-top:8px}
+  .C .g .p i{display:block;height:100%;border-radius:9px;background:#ea580c}
+  .C .cta{margin:14px 18px 0;background:#1d1b27;color:#fff;text-align:center;padding:13px;border-radius:14px;font-size:13px;font-weight:700}
+  .note{max-width:640px;margin:30px auto 0;background:#fff;border-radius:14px;padding:16px 18px;font-size:13px;line-height:1.55}
+  .note li{margin-left:18px}
+</style>
+</head>
+<body>
+<h1>Thai Vocab Flashcards · Mobile UI options</h1>
+<div class="sub">Sample word: น้ำ (náam · water). Pick A, B or C, or mix them.</div>
+
+<div class="wrap">
+
+  <!-- OPTION A -->
+  <div class="opt">
+    <h2>A · Classic flip card</h2>
+    <p>Light, calm and familiar. One big card, tap to flip, then rate yourself. Best for focused study.</p>
+    <div class="phone A">
+      <div class="bar"><span>9:41</span><span>●●●</span></div>
+      <div class="top"><span>Daily words</span><span>17 / 50</span></div>
+      <div class="prog"><i></i></div>
+      <div class="card">
+        <div class="big th">น้ำ</div>
+        <div class="rom">náam</div>
+        <span class="pill" style="background:#dbeafe;color:#1e40af">High tone</span>
+        <div class="spk">🔊</div>
+        <div class="tap">Tap card to see meaning</div>
+      </div>
+      <div class="btns">
+        <div style="background:#fee2e2;color:#b91c1c">Again</div>
+        <div style="background:#fef3c7;color:#92400e">Hard</div>
+        <div style="background:#dcfce7;color:#166534">Easy</div>
+      </div>
+      <div class="tab"><div class="on"><b>🃏</b>Study</div><div><b>📚</b>Words</div><div><b>📈</b>Progress</div></div>
+    </div>
+  </div>
+
+  <!-- OPTION B -->
+  <div class="opt">
+    <h2>B · Swipe stack, tone colours</h2>
+    <p>Dark, gesture based. Swipe right if you know it, left if not. Each tone has its own colour so you see the tone as well as hear it.</p>
+    <div class="phone B">
+      <div class="bar"><span>9:41</span><span>●●●</span></div>
+      <div class="hd"><b>Food &amp; drink</b><span class="pill" style="background:#2e2745;color:#c4b5fd">🔥 6 days</span></div>
+      <div class="stack">
+        <div class="c b2"></div><div class="c b1"></div>
+        <div class="c top">
+          <div class="big th">น้ำ</div>
+          <div class="rom">náam</div>
+          <div class="mean">water</div>
+          <div class="tone"><span class="pill" style="background:#3b1d5e;color:#e9d5ff">↗ rising tone</span></div>
+          <div class="wave"><i style="height:8px"></i><i style="height:16px"></i><i style="height:22px"></i><i style="height:12px"></i><i style="height:18px"></i><i style="height:9px"></i><i style="height:14px"></i></div>
+        </div>
+      </div>
+      <div class="hint"><span>← Still learning</span><span>Got it →</span></div>
+      <div class="tab"><div class="on"><b>🃏</b>Swipe</div><div><b>🎧</b>Listen</div><div><b>🗂</b>Topics</div></div>
+    </div>
+  </div>
+
+  <!-- OPTION C -->
+  <div class="opt">
+    <h2>C · Topic home first</h2>
+    <p>Warm and playful. Home shows everyday topics with progress, so you choose what to learn today. Quizzes and streak up front.</p>
+    <div class="phone C">
+      <div class="bar"><span>9:41</span><span>●●●</span></div>
+      <div class="hello"><small>สวัสดี · sawatdee</small><h3>Today's words</h3></div>
+      <div class="streak"><div><b>🔥 6 days</b>Keep your streak</div><div style="text-align:right"><b>12</b>due today</div></div>
+      <div class="grid">
+        <div class="g"><div class="e">🍜</div><b>Food &amp; drink</b><small>14 / 40</small><div class="p"><i style="width:35%"></i></div></div>
+        <div class="g"><div class="e">🔢</div><b>Numbers</b><small>22 / 30</small><div class="p"><i style="width:73%"></i></div></div>
+        <div class="g"><div class="e">🚕</div><b>Getting around</b><small>6 / 35</small><div class="p"><i style="width:17%"></i></div></div>
+        <div class="g"><div class="e">🛍</div><b>Shopping</b><small>3 / 30</small><div class="p"><i style="width:10%"></i></div></div>
+        <div class="g"><div class="e">🏃</div><b>Daily verbs</b><small>9 / 50</small><div class="p"><i style="width:18%"></i></div></div>
+        <div class="g"><div class="e">⏰</div><b>Time &amp; days</b><small>0 / 30</small><div class="p"><i style="width:2%"></i></div></div>
+      </div>
+      <div class="cta">Start 5-min quiz →</div>
+      <div class="tab"><div class="on"><b>🏠</b>Home</div><div><b>❓</b>Quiz</div><div><b>⚙️</b>Settings</div></div>
+    </div>
+  </div>
+
+</div>
+
+<div class="note">
+  <b>What is common to all three</b>
+  <ul>
+    <li>Installable on your phone (PWA: "Add to Home Screen"), works offline.</li>
+    <li>Each card: Thai script, romanization with tone, meaning, audio button.</li>
+    <li>Spaced repetition decides what comes back and when.</li>
+    <li>Starter deck: about 300 everyday words in topics: food, numbers, getting around, shopping, daily verbs, time, family and feelings.</li>
+  </ul>
+  <br><b>Tell me:</b> A, B or C (or a mix), and I'll build it.
+</div>
+</body>
+</html>
