@@ -1,1 +1,1 @@
-{"versionCode":2,"versionName":"1.1","notes":"In-app updates. Sound now uses Android text-to-speech."}
+{"versionCode": 3, "versionName": "1.2", "notes": "Fixes sound: Thai words now play through Android text-to-speech."}

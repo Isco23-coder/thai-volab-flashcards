@@ -12,6 +12,8 @@
   var NATIVE = !!(CAP && CAP.isNativePlatform && CAP.isNativePlatform());
   function plug(name) {
     if (!NATIVE) return null;
+    // Plugin objects are created by @capacitor/core (www/capacitor.js); the native bridge only lists them.
+    if (CAP.registerPlugin) { try { return CAP.registerPlugin(name); } catch (e) {} }
     if (CAP.Plugins && CAP.Plugins[name]) return CAP.Plugins[name];
     return new Proxy({}, { get: function (t, m) { return function (o) { return CAP.nativePromise(name, m, o || {}); }; } });
   }
@@ -58,31 +60,39 @@
   if (hasTTS) { pickVoice(); speechSynthesis.onvoiceschanged = pickVoice; }
   var warned = false;
   var NTTS = plug('TextToSpeech');
-  var thOK = null, seq = 0;
+  var seq = 0;
   function installHint(msg) {
     var t = $('toast'); t.onclick = function () { t.hidden = true; try { NTTS.openInstall(); } catch (e) {} };
     toast(msg + ' Tap here to install.');
   }
+  function errText(e) { return (e && (e.message || e.errorMessage)) || String(e); }
+  // Android's speech engine starts in the background, so early calls can fail with
+  // "Not yet initialized": wait and retry instead of giving up.
   async function nativeSpeak(text, lang, rate) {
-    if (lang !== 'en-US') {
-      if (thOK === null) {
-        try { thOK = !!(await NTTS.isLanguageSupported({ lang: 'th-TH' })).supported; } catch (e) { thOK = false; }
-      }
-      if (!thOK) { if (!warned) { installHint('No Thai voice installed.'); warned = true; } return; }
-    }
     var mine = ++seq;
-    try {
-      await NTTS.speak({ text: text, lang: lang, rate: rate || S.rate, pitch: 1.0, volume: 1.0, category: 'ambient', queueStrategy: 0 });
-    } catch (e) {
-      if (mine !== seq) return;
-      if (!warned) { installHint('Could not play sound (' + (e && e.message ? e.message : 'speech engine error') + ').'); warned = true; }
+    for (var attempt = 0; attempt < 12; attempt++) {
+      try {
+        await NTTS.speak({ text: text, lang: lang, rate: rate || S.rate, pitch: 1.0, volume: 1.0, category: 'ambient', queueStrategy: 0 });
+        return;
+      } catch (e) {
+        if (mine !== seq) return;
+        var m = errText(e);
+        if (/initiali[sz]ed/i.test(m) && attempt < 11) { await new Promise(function (r) { setTimeout(r, 500); }); if (mine !== seq) return; continue; }
+        if (!warned) {
+          warned = true;
+          if (/language/i.test(m)) installHint('No Thai voice on this phone.');
+          else if (/initiali[sz]ed/i.test(m)) installHint('Text-to-speech engine did not start.');
+          else installHint('Could not play sound (' + m + ').');
+        }
+        return;
+      }
     }
   }
   function speak(text, lang, rate) {
     lang = lang || 'th-TH';
     if (NTTS) return nativeSpeak(text, lang, rate);
     return new Promise(function (res) {
-      if (!hasTTS) { if (!warned) { toast('Speech is not available in this browser'); warned = true; } return res(); }
+      if (!hasTTS) { if (!warned) { toast('No speech engine found (' + (NATIVE ? 'app' : 'browser') + ' mode). Open Topics > Test sound.'); warned = true; } return res(); }
       var th = lang !== 'en-US';
       if (th && !voice) pickVoice();
       if (th && !voice && !warned) { toast('No Thai voice found on this device.'); warned = true; }
@@ -149,7 +159,7 @@
     st.innerHTML = '<div class="c b2"></div><div class="c b1"></div><div class="c top" id="top">' + cardInner(w, true) + '</div>';
     var top = $('top'); top.style.borderColor = w.t.length === 1 ? TONES[w.t].c : '#a78bfa';
     wire(top);
-    $('count').textContent = queue.length + ' to go in this session';
+    $('count').textContent = queue.length + ' to go in this session · v' + window.APP_VERSION;
     if (S.auto) speak(w.th, 'th-TH');
   }
   function fling(dir) {
@@ -255,7 +265,7 @@
       rows += '<div class="cr' + (S.topic === i ? ' sel' : '') + '"><div class="t">' + name + ' <small>' + c[i].k + ' / ' + c[i].n + '</small></div>' +
         '<div class="bar"><i style="width:' + (c[i].k / c[i].n * 100) + '%"></i></div><div class="b"><button class="p" data-study="' + i + '">Study</button><button data-browse="' + i + '">Browse</button></div></div>';
     });
-    var about = '<div class="about"><h4>ABOUT THIS APP</h4><div class="v">Thai Vocab ' + (info ? 'v' + info.versionName : '(web)') + '</div><div class="b"><button id="chkUpd">Check for updates</button><button id="tstSnd">Test sound</button></div></div>';
+    var about = '<div class="about"><h4>ABOUT THIS APP</h4><div class="v">Thai Vocab v' + (info ? info.versionName : window.APP_VERSION + (NATIVE ? '' : ' (web)')) + '</div><div class="b"><button id="chkUpd">Check for updates</button><button id="tstSnd">Test sound</button></div></div>';
     $('topicsBody').innerHTML = guide + '<div class="cats">' + rows + '</div>' + about;
     $('chkUpd').onclick = function () { checkUpdate(true); };
     $('tstSnd').onclick = soundTest;
