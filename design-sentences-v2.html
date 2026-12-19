@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sentences screen redesign · 3 UI options</title>
+<style>
+  :root{--bg:#16131f;--card:#241f33;--card2:#2e2745;--text:#f2effa;--mute:#a59fba;--line:#2a2538;--accent:#a78bfa;
+        --M:#60a5fa;--L:#34d399;--F:#f87171;--H:#fbbf24;--R:#c084fc}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Thai",sans-serif;background:#eceaf3;color:#1d1b27;padding:22px 12px 60px}
+  h1{font-size:21px;text-align:center;margin-bottom:6px}
+  .sub{text-align:center;color:#5d5a72;font-size:13.5px;max-width:640px;margin:0 auto 26px;line-height:1.5}
+  .opt{max-width:640px;margin:0 auto 44px}
+  .opt h2{font-size:17px;margin-bottom:4px}
+  .opt p{font-size:13.5px;color:#5d5a72;margin-bottom:14px;line-height:1.5;max-width:60ch}
+  .pair{display:flex;flex-wrap:wrap;gap:22px;justify-content:center}
+  .cap{font-size:12px;color:#5d5a72;text-align:center;margin-top:8px}
+  .phone{width:290px;height:600px;border-radius:34px;border:8px solid #1d1b27;background:var(--bg);color:var(--text);overflow:hidden;display:flex;flex-direction:column;position:relative;box-shadow:0 12px 30px rgba(29,27,39,.18)}
+  .bar{height:24px;flex:none;display:flex;justify-content:space-between;align-items:center;padding:0 18px;font-size:10.5px;color:#bbb}
+  .hd{flex:none;padding:2px 14px 8px;display:flex;justify-content:space-between;align-items:center}.hd b{font-size:15px}
+  .chips{display:flex;gap:5px}
+  .chip{background:var(--card2);color:#c4b5fd;border-radius:99px;padding:4px 9px;font-size:10.5px;font-weight:600;white-space:nowrap}
+  .th{font-family:"Noto Sans Thai","Sarabun",system-ui,sans-serif}
+  .M{color:var(--M)}.L{color:var(--L)}.F{color:var(--F)}.H{color:var(--H)}.R{color:var(--R)}
+  .scroll{flex:1;overflow:hidden;position:relative}
+  .tab{flex:none;display:flex;border-top:1px solid var(--line);background:var(--bg)}
+  .tab div{flex:1;text-align:center;padding:6px 0 9px;font-size:9.5px;color:#888}.tab div b{display:block;font-size:15px;font-weight:400}
+  .tab .on{color:#c4b5fd;font-weight:700}
+
+  /* shared builder */
+  .sent{margin:0 14px;background:var(--card);border-radius:20px;padding:12px 10px 10px;text-align:center;border:2px solid var(--card2)}
+  .w{display:inline-flex;flex-direction:column;align-items:center;margin:0 2px 5px}
+  .w .t{font-size:23px;line-height:1.2}.w .r{font-size:10.5px;font-weight:700}
+  .w.s{border-bottom:2px dashed var(--H)}
+  .en{font-size:12.5px;color:var(--mute);margin:3px 0 9px}
+  .row{display:flex;justify-content:center;gap:8px;align-items:center}
+  .who{display:flex;background:var(--card2);border-radius:99px;padding:2px;font-size:10.5px}
+  .who span{padding:4px 9px;border-radius:99px;color:#c4b5fd}.who .on{background:var(--accent);color:#16131f;font-weight:700}
+  .play{width:36px;height:36px;border-radius:50%;background:var(--accent);color:#16131f;display:grid;place-items:center;font-size:14px}
+  .lbl{font-size:12px;color:var(--mute);padding:12px 14px 6px;font-weight:600}
+  .lbl i{font-style:normal;color:#6f6987;font-weight:400}
+  .opts{display:grid;grid-template-columns:repeat(auto-fill,minmax(56px,1fr));gap:5px;padding:0 14px}
+  .opts>span{background:var(--card);border-radius:11px;padding:6px 2px;text-align:center;font-size:13.5px;border:2px solid transparent}
+  .opts small{display:block;font-size:9px;font-weight:700;line-height:1.3;white-space:nowrap}
+  .opts em{display:block;font-size:8.5px;font-style:normal;color:var(--mute)}
+  .opts>.sel{border-color:var(--H)}
+  .fade{position:absolute;left:0;right:0;bottom:0;height:38px;background:linear-gradient(transparent,var(--bg))}
+
+  /* A: title + sheet */
+  .ptitle{flex:none;display:flex;align-items:center;gap:6px;padding:0 14px 10px}
+  .ptitle .nav{width:34px;height:34px;border-radius:50%;background:var(--card2);display:grid;place-items:center;color:#c4b5fd;font-size:15px;flex:none}
+  .ptitle .pick{flex:1;background:var(--card2);border-radius:14px;padding:6px 12px;display:flex;justify-content:space-between;align-items:center}
+  .ptitle .pick b{font-size:14px}.ptitle .pick small{display:block;font-size:10px;color:var(--mute)}
+  .ptitle .pick span{color:#c4b5fd;font-size:12px}
+  .dim{position:absolute;inset:0;background:rgba(10,8,16,.6)}
+  .sheet{position:absolute;left:0;right:0;bottom:0;top:70px;background:#1d1929;border-radius:22px 22px 0 0;padding:8px 14px 14px;overflow:hidden}
+  .grab{width:38px;height:4px;border-radius:9px;background:#4a4363;margin:0 auto 10px}
+  .sheet h4{font-size:14px;margin-bottom:8px}
+  .search{background:var(--card2);border-radius:12px;padding:8px 12px;font-size:12px;color:var(--mute);margin-bottom:6px}
+  .grp{font-size:11.5px;color:var(--mute);font-weight:600;margin:10px 0 6px}
+  .wrapc{display:flex;flex-wrap:wrap;gap:5px}
+  .wrapc span{background:var(--card2);color:#e4dcff;border-radius:99px;padding:5px 10px;font-size:11.5px}
+  .wrapc .on{background:var(--accent);color:#16131f;font-weight:700}
+
+  /* B: phrasebook list */
+  .bsearch{margin:0 14px 4px;background:var(--card2);border-radius:12px;padding:8px 12px;font-size:12px;color:var(--mute)}
+  .sec{font-size:12px;font-weight:700;padding:12px 14px 4px;display:flex;align-items:center;gap:6px}
+  .sec em{font-style:normal;font-weight:400;color:#6f6987;font-size:11px;margin-left:auto}
+  .li{margin:0 14px;padding:8px 2px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between}
+  .li b{font-size:13.5px;font-weight:600;display:block}.li small{font-size:12px;color:var(--mute)}
+  .li .ar{color:#6f6987;font-size:15px}
+  .back{flex:none;display:flex;align-items:center;gap:8px;padding:0 14px 10px}
+  .back .nav{width:32px;height:32px;border-radius:50%;background:var(--card2);display:grid;place-items:center;color:#c4b5fd}
+  .back b{font-size:15px}.back small{display:block;font-size:10.5px;color:var(--mute)}
+
+  /* C: situation tabs */
+  .sits{flex:none;display:grid;grid-template-columns:repeat(6,1fr);gap:4px;padding:0 12px 8px}
+  .sits div{text-align:center;border-radius:12px;padding:5px 0 4px;font-size:9px;color:var(--mute);background:var(--card)}
+  .sits div b{display:block;font-size:17px;font-weight:400;line-height:1.3}
+  .sits .on{background:var(--card2);color:var(--text);font-weight:700;box-shadow:inset 0 -2px 0 var(--accent)}
+  .cpats{flex:none;display:flex;flex-wrap:wrap;gap:5px;padding:0 14px 10px}
+  .cpats span{background:var(--card);color:#e4dcff;border-radius:99px;padding:5px 10px;font-size:11.5px;border:1px solid var(--card2)}
+  .cpats .on{background:var(--accent);color:#16131f;font-weight:700;border-color:var(--accent)}
+  .sticky{flex:none;padding-bottom:6px;border-bottom:1px solid var(--line);background:var(--bg)}
+
+  .note{max-width:640px;margin:0 auto;background:#fff;border-radius:16px;padding:16px 18px;font-size:13.5px;line-height:1.55;color:#3a374b}
+  .note b{color:#1d1b27}
+</style>
+</head>
+<body>
+<h1>Sentences screen: 3 layout options</h1>
+<p class="sub">Today all 35 patterns sit in one strip you have to swipe sideways. Each option below removes that strip and puts the patterns into 6 situations, so you can see them all and find one quickly. In all three, the sentence card stays pinned at the top while you pick words.</p>
+
+<!-- ================= A ================= -->
+<section class="opt">
+  <h2>A · One pattern at a time, picker on tap</h2>
+  <p>The current pattern is shown as a title. Use ‹ › to step through the patterns in order, or tap the title to open a sheet with all 35, grouped by situation, plus search. The builder gets the most room.</p>
+  <div class="pair">
+    <div>
+      <div class="phone">
+        <div class="bar"><span>9:41</span><span>●●● ▮</span></div>
+        <div class="hd"><b>Build a sentence</b><div class="chips"><span class="chip">v1.6</span><span class="chip">🔊 Auto</span></div></div>
+        <div class="ptitle"><span class="nav">‹</span><div class="pick"><div><b>I'll have…</b><small>Food &amp; shops · 3 of 8</small></div><span>▾</span></div><span class="nav">›</span></div>
+        <div class="scroll">
+          <div class="sent">
+            <span class="w"><span class="t th">เอา</span><span class="r M">ao</span></span>
+            <span class="w s"><span class="t th">ข้าวผัด</span><span class="r"><span class="F">khâao</span>-<span class="L">phàt</span></span></span>
+            <span class="w s"><span class="t th">สอง</span><span class="r R">sǎawng</span></span>
+            <span class="w s"><span class="t th">จาน</span><span class="r M">jaan</span></span>
+            <span class="w"><span class="t th">ครับ</span><span class="r H">khráp</span></span>
+            <div class="en">I'll have two plates of fried rice.</div>
+            <div class="row"><div class="who"><span class="on">♂ ครับ</span><span>♀ ค่ะ</span></div><span class="play">▶</span></div>
+          </div>
+          <div class="lbl">Order</div>
+          <div class="opts">
+            <span><span class="th">กาแฟ</span><small><span class="M">gaa</span>-<span class="M">fae</span></small><em>coffee</em></span>
+            <span><span class="th">ชา</span><small class="M">chaa</small><em>tea</em></span>
+            <span><span class="th">น้ำ</span><small class="H">náam</small><em>water</em></span>
+            <span><span class="th">เบียร์</span><small class="M">bia</small><em>beer</em></span>
+            <span class="sel"><span class="th">ข้าวผัด</span><small><span class="F">khâao</span>-<span class="L">phàt</span></small><em>fried rice</em></span>
+            <span><span class="th">ส้มตำ</span><small><span class="F">sôm</span>-<span class="M">dtam</span></small><em>papaya salad</em></span>
+            <span><span class="th">ก๋วยเตี๋ยว</span><small><span class="R">gǔai</span>-<span class="R">dtǐao</span></small><em>noodles</em></span>
+          </div>
+          <div class="lbl">How many</div>
+          <div class="opts">
+            <span><span class="th">หนึ่ง</span><small class="L">nùeng</small><em>one</em></span>
+            <span class="sel"><span class="th">สอง</span><small class="R">sǎawng</small><em>two</em></span>
+            <span><span class="th">สาม</span><small class="R">sǎam</small><em>three</em></span>
+          </div>
+          <div class="fade"></div>
+        </div>
+        <div class="tab"><div><b>🃏</b>Swipe</div><div class="on"><b>🧩</b>Sentences</div><div><b>🎧</b>Listen</div><div><b>🗂</b>Topics</div></div>
+      </div>
+      <div class="cap">Building a sentence</div>
+    </div>
+    <div>
+      <div class="phone">
+        <div class="bar"><span>9:41</span><span>●●● ▮</span></div>
+        <div class="hd"><b>Build a sentence</b><div class="chips"><span class="chip">v1.6</span><span class="chip">🔊 Auto</span></div></div>
+        <div class="ptitle"><span class="nav">‹</span><div class="pick"><div><b>I'll have…</b><small>Food &amp; shops · 3 of 8</small></div><span>▾</span></div><span class="nav">›</span></div>
+        <div class="dim"></div>
+        <div class="sheet">
+          <div class="grab"></div>
+          <h4>Choose a pattern</h4>
+          <div class="search">🔍  Search: taxi, pain, price…</div>
+          <div class="grp">👋 Meeting people</div>
+          <div class="wrapc"><span>Nice to meet…</span><span>I'm from…</span><span>I study / work…</span><span>Can you speak…?</span><span>I am / am not…</span><span>I like…</span></div>
+          <div class="grp">🍜 Food &amp; shops</div>
+          <div class="wrapc"><span>I want…</span><span>Can I have…?</span><span class="on">I'll have…</span><span>Please don't add…</span><span>Do you have…?</span><span>How much…?</span><span>Is it…or…?</span><span>A bit too…</span></div>
+          <div class="grp">🚕 Getting around</div>
+          <div class="wrapc"><span>Where is…?</span><span>Is there…nearby?</span><span>How do I get to…?</span><span>Take me to…</span><span>I'm going…</span><span>I'm looking for…</span></div>
+          <div class="grp">⏰ Time &amp; plans</div>
+          <div class="wrapc"><span>What time…?</span><span>When…?</span><span>Have you…yet?</span><span>I already…</span><span>Let's…</span></div>
+          <div class="fade" style="background:linear-gradient(transparent,#1d1929)"></div>
+        </div>
+      </div>
+      <div class="cap">Tap the title: all patterns, no sideways scrolling</div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= B ================= -->
+<section class="opt">
+  <h2>B · Phrasebook list, then the builder</h2>
+  <p>The tab opens on a list, like a phrasebook: situations top to bottom, each pattern with its Thai frame underneath so you can see the shape before you open it. Tap one to open the builder; ‹ goes back to the list.</p>
+  <div class="pair">
+    <div>
+      <div class="phone">
+        <div class="bar"><span>9:41</span><span>●●● ▮</span></div>
+        <div class="hd"><b>Sentences</b><div class="chips"><span class="chip">v1.6</span><span class="chip">🔊 Auto</span></div></div>
+        <div class="bsearch">🔍  Search: taxi, pain, price…</div>
+        <div class="scroll">
+          <div class="sec">👋 Meeting people <em>6</em></div>
+          <div class="li"><div><b>Nice to meet you</b><small class="th">ยินดีที่ได้รู้จัก ครับ</small></div><span class="ar">›</span></div>
+          <div class="li"><div><b>I'm from…</b><small class="th">ผม มา จาก … ครับ</small></div><span class="ar">›</span></div>
+          <div class="li"><div><b>Can you speak…?</b><small class="th">พูด … ได้ ไหม ครับ</small></div><span class="ar">›</span></div>
+          <div class="sec">🍜 Food &amp; shops <em>8</em></div>
+          <div class="li"><div><b>I want…</b><small class="th">ผม อยาก … ครับ</small></div><span class="ar">›</span></div>
+          <div class="li"><div><b>I'll have…</b><small class="th">เอา … … … ครับ</small></div><span class="ar">›</span></div>
+          <div class="li"><div><b>How much…?</b><small class="th">… เท่าไหร่ ครับ</small></div><span class="ar">›</span></div>
+          <div class="li"><div><b>Please don't add…</b><small class="th">ไม่ใส่ … ครับ</small></div><span class="ar">›</span></div>
+          <div class="fade"></div>
+        </div>
+        <div class="tab"><div><b>🃏</b>Swipe</div><div class="on"><b>🧩</b>Sentences</div><div><b>🎧</b>Listen</div><div><b>🗂</b>Topics</div></div>
+      </div>
+      <div class="cap">The list (scrolls up and down only)</div>
+    </div>
+    <div>
+      <div class="phone">
+        <div class="bar"><span>9:41</span><span>●●● ▮</span></div>
+        <div class="hd"><b>Sentences</b><div class="chips"><span class="chip">v1.6</span><span class="chip">🔊 Auto</span></div></div>
+        <div class="back"><span class="nav">‹</span><div><b>I'll have…</b><small>Food &amp; shops</small></div></div>
+        <div class="scroll">
+          <div class="sent">
+            <span class="w"><span class="t th">เอา</span><span class="r M">ao</span></span>
+            <span class="w s"><span class="t th">กาแฟ</span><span class="r"><span class="M">gaa</span>-<span class="M">fae</span></span></span>
+            <span class="w s"><span class="t th">สอง</span><span class="r R">sǎawng</span></span>
+            <span class="w s"><span class="t th">แก้ว</span><span class="r F">gâew</span></span>
+            <span class="w"><span class="t th">ค่ะ</span><span class="r F">khâ</span></span>
+            <div class="en">I'll have two glasses of coffee.</div>
+            <div class="row"><div class="who"><span>♂ ครับ</span><span class="on">♀ ค่ะ</span></div><span class="play">▶</span></div>
+          </div>
+          <div class="lbl">Order</div>
+          <div class="opts">
+            <span class="sel"><span class="th">กาแฟ</span><small><span class="M">gaa</span>-<span class="M">fae</span></small><em>coffee</em></span>
+            <span><span class="th">ชา</span><small class="M">chaa</small><em>tea</em></span>
+            <span><span class="th">น้ำ</span><small class="H">náam</small><em>water</em></span>
+            <span><span class="th">เบียร์</span><small class="M">bia</small><em>beer</em></span>
+            <span><span class="th">ข้าวผัด</span><small><span class="F">khâao</span>-<span class="L">phàt</span></small><em>fried rice</em></span>
+            <span><span class="th">ส้มตำ</span><small><span class="F">sôm</span>-<span class="M">dtam</span></small><em>papaya salad</em></span>
+            <span><span class="th">ก๋วยเตี๋ยว</span><small><span class="R">gǔai</span>-<span class="R">dtǐao</span></small><em>noodles</em></span>
+          </div>
+          <div class="lbl">How many</div>
+          <div class="opts">
+            <span><span class="th">หนึ่ง</span><small class="L">nùeng</small><em>one</em></span>
+            <span class="sel"><span class="th">สอง</span><small class="R">sǎawng</small><em>two</em></span>
+            <span><span class="th">สาม</span><small class="R">sǎam</small><em>three</em></span>
+          </div>
+          <div class="fade"></div>
+        </div>
+        <div class="tab"><div><b>🃏</b>Swipe</div><div class="on"><b>🧩</b>Sentences</div><div><b>🎧</b>Listen</div><div><b>🗂</b>Topics</div></div>
+      </div>
+      <div class="cap">After tapping “I'll have…”</div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= C ================= -->
+<section class="opt">
+  <h2>C · Situation tabs on one screen</h2>
+  <p>Six situation buttons fit across the screen, so nothing scrolls sideways. Tap a situation and its 5–8 patterns wrap onto a couple of lines below; the builder follows. Everything is one tap away, but the top part takes more room.</p>
+  <div class="pair">
+    <div>
+      <div class="phone">
+        <div class="bar"><span>9:41</span><span>●●● ▮</span></div>
+        <div class="hd"><b>Build a sentence</b><div class="chips"><span class="chip">v1.6</span><span class="chip">🔊 Auto</span></div></div>
+        <div class="sticky">
+          <div class="sits">
+            <div><b>👋</b>Meet</div><div class="on"><b>🍜</b>Food</div><div><b>🚕</b>Travel</div><div><b>⏰</b>Time</div><div><b>🆘</b>Help</div><div><b>💬</b>Daily</div>
+          </div>
+          <div class="cpats"><span>I want…</span><span>Can I have…?</span><span class="on">I'll have…</span><span>Please don't add…</span><span>Do you have…?</span><span>How much…?</span><span>Is it…or…?</span><span>A bit too…</span></div>
+        </div>
+        <div class="scroll" style="padding-top:10px">
+          <div class="sent">
+            <span class="w"><span class="t th">เอา</span><span class="r M">ao</span></span>
+            <span class="w s"><span class="t th">ข้าวผัด</span><span class="r"><span class="F">khâao</span>-<span class="L">phàt</span></span></span>
+            <span class="w s"><span class="t th">สอง</span><span class="r R">sǎawng</span></span>
+            <span class="w s"><span class="t th">จาน</span><span class="r M">jaan</span></span>
+            <span class="w"><span class="t th">ครับ</span><span class="r H">khráp</span></span>
+            <div class="en">I'll have two plates of fried rice.</div>
+            <div class="row"><div class="who"><span class="on">♂ ครับ</span><span>♀ ค่ะ</span></div><span class="play">▶</span></div>
+          </div>
+          <div class="lbl">Order</div>
+          <div class="opts">
+            <span><span class="th">กาแฟ</span><small><span class="M">gaa</span>-<span class="M">fae</span></small><em>coffee</em></span>
+            <span><span class="th">ชา</span><small class="M">chaa</small><em>tea</em></span>
+            <span><span class="th">น้ำ</span><small class="H">náam</small><em>water</em></span>
+            <span><span class="th">เบียร์</span><small class="M">bia</small><em>beer</em></span>
+            <span class="sel"><span class="th">ข้าวผัด</span><small><span class="F">khâao</span>-<span class="L">phàt</span></small><em>fried rice</em></span>
+            <span><span class="th">ส้มตำ</span><small><span class="F">sôm</span>-<span class="M">dtam</span></small><em>papaya salad</em></span>
+          </div>
+          <div class="fade"></div>
+        </div>
+        <div class="tab"><div><b>🃏</b>Swipe</div><div class="on"><b>🧩</b>Sentences</div><div><b>🎧</b>Listen</div><div><b>🗂</b>Topics</div></div>
+      </div>
+      <div class="cap">Food situation selected</div>
+    </div>
+  </div>
+</section>
+
+<div class="note">
+  <b>The same in all three:</b> no sideways scrolling anywhere. Word choices sit in a tidy 4-column grid, the sentence card stays visible while you pick words, and section labels are in plain sentence case. The 6 situations are Meeting people, Food &amp; shops, Getting around, Time &amp; plans, Help &amp; problems and Everyday. Reply <b>A</b>, <b>B</b> or <b>C</b> (or a mix), and I'll build it and release v1.6.
+</div>
+</body>
+</html>
