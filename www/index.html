@@ -30,6 +30,11 @@
       <div class="count" id="count"></div>
     </section>
 
+    <section id="view-sent" class="view" hidden>
+      <div class="pats" id="pats"></div>
+      <div class="sbody" id="sbody"></div>
+    </section>
+
     <section id="view-listen" class="view" hidden>
       <div class="listen-card" id="listenCard"></div>
       <div class="ctrl">
@@ -55,6 +60,7 @@
 
   <nav class="tabs">
     <button data-tab="swipe" class="on"><b>🃏</b>Swipe</button>
+    <button data-tab="sent"><b>🧩</b>Sentences</button>
     <button data-tab="listen"><b>🎧</b>Listen</button>
     <button data-tab="topics"><b>🗂</b>Topics</button>
   </nav>
@@ -69,6 +75,7 @@
 </div>
 <script src="capacitor.js"></script>
 <script src="words.js"></script>
+<script src="sentences.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

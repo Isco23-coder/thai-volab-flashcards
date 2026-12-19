@@ -304,15 +304,88 @@
     var b = e.target.closest('[data-i]'); if (b) speak(W[+b.dataset.i].th, 'th-TH');
   });
 
+  // ---------- sentences (pattern builder) ----------
+  var PATS = window.PATTERNS || [], WMAP = {};
+  W.forEach(function (w) { if (!WMAP[w.th]) WMAP[w.th] = w; });
+  if (!S.sel) S.sel = {};
+  function selOf(pi) { return S.sel[pi] || (S.sel[pi] = {}); }
+  function slotOpts(p, name, sel) {
+    var s = p.slots[name];
+    if (!s.by) return s.opts;
+    var parent = slotOpts(p, s.by, sel)[sel[s.by] || 0];
+    return (parent && s.opts[parent[0]]) || [];
+  }
+  function slotLabel(p, name, sel) {
+    var s = p.slots[name];
+    if (!s.by) return s.label;
+    var parent = slotOpts(p, s.by, sel)[sel[s.by] || 0];
+    return (s.labels && parent && s.labels[parent[0]]) || 'CHOOSE';
+  }
+  function pick(p, name, sel) { var o = slotOpts(p, name, sel); return o[Math.min(sel[name] || 0, o.length - 1)]; }
+  function sentTokens() {
+    var p = PATS[S.pat || 0], sel = selOf(S.pat || 0), out = [];
+    p.parts.forEach(function (part) {
+      if (part === '@S') out.push({ th: S.gender === 'f' ? 'ฉัน' : 'ผม' });
+      else if (part === '@P') {
+        var prev = out.length ? out[out.length - 1].th : '';
+        out.push({ th: S.gender === 'f' ? ((p.q || prev === 'นะ') ? 'คะ' : 'ค่ะ') : 'ครับ' });
+      } else if (typeof part === 'string') part.split(' ').forEach(function (x) { out.push({ th: x }); });
+      else pick(p, part.s, sel)[0].split(' ').forEach(function (x) { out.push({ th: x, slot: true }); });
+    });
+    return out;
+  }
+  function sentEnglish() {
+    var p = PATS[S.pat || 0], sel = selOf(S.pat || 0);
+    var e = p.en.replace(/\{(\w+)\}/g, function (m, k) { return pick(p, k, sel)[1]; });
+    return e.charAt(0).toUpperCase() + e.slice(1);
+  }
+  function sentThai() { return sentTokens().map(function (t) { return t.th; }).join(''); }
+  function renderSent() {
+    if (!PATS.length) return;
+    if ((S.pat || 0) >= PATS.length) S.pat = 0;
+    var pi = S.pat || 0, p = PATS[pi], sel = selOf(pi);
+    $('pats').innerHTML = PATS.map(function (x, i) { return '<button data-pat="' + i + '"' + (i === pi ? ' class="on"' : '') + '>' + x.chip + '</button>'; }).join('');
+    var words = sentTokens().map(function (t) {
+      var w = WMAP[t.th];
+      return '<span class="sw' + (t.slot ? ' slot' : '') + '" data-word="' + t.th + '"><span class="t th">' + t.th + '</span><span class="r">' + (w ? romHtml(w) : '') + '</span></span>';
+    }).join('');
+    var card = '<div class="sent">' + words + '<div class="sen">' + sentEnglish() + '</div>' +
+      '<div class="srow"><div class="who"><button data-g="m"' + (S.gender !== 'f' ? ' class="on"' : '') + '>♂ ครับ</button><button data-g="f"' + (S.gender === 'f' ? ' class="on"' : '') + '>♀ ค่ะ</button></div>' +
+      '<button class="splay" id="sPlay" aria-label="Play sentence">▶</button></div></div>';
+    var slots = Object.keys(p.slots).map(function (name) {
+      var opts = slotOpts(p, name, sel), cur = Math.min(sel[name] || 0, opts.length - 1);
+      return '<div class="slbl">' + slotLabel(p, name, sel) + '</div><div class="sopts">' + opts.map(function (o, i) {
+        var rom = o[0].split(' ').map(function (x) { var w = WMAP[x]; return w ? romHtml(w) : ''; }).join(' ');
+        return '<button data-slot="' + name + '" data-opt="' + i + '"' + (i === cur ? ' class="sel"' : '') + '><span class="th">' + o[0].replace(/ /g, '') + '</span><small>' + rom + '</small><em>' + o[1] + '</em></button>';
+      }).join('') + '</div>';
+    }).join('');
+    $('sbody').innerHTML = card + slots;
+  }
+  function sentChanged() { save(); renderSent(); if (S.auto) speak(sentThai(), 'th-TH'); }
+  $('view-sent').addEventListener('click', function (e) {
+    var b;
+    if ((b = e.target.closest('[data-pat]'))) { S.pat = +b.dataset.pat; save(); renderSent(); $('sbody').scrollTop = 0; if (S.auto) speak(sentThai(), 'th-TH'); return; }
+    if ((b = e.target.closest('[data-slot]'))) {
+      var p = PATS[S.pat || 0], sel = selOf(S.pat || 0), name = b.dataset.slot;
+      sel[name] = +b.dataset.opt;
+      Object.keys(p.slots).forEach(function (k) { if (p.slots[k].by === name) sel[k] = 0; });
+      return sentChanged();
+    }
+    if ((b = e.target.closest('[data-g]'))) { S.gender = b.dataset.g; return sentChanged(); }
+    if (e.target.closest('#sPlay')) return speak(sentThai(), 'th-TH');
+    if ((b = e.target.closest('[data-word]'))) return speak(b.dataset.word, 'th-TH');
+  });
+
   // ---------- tabs ----------
   var cur = 'swipe';
   function show(tab) {
     if (cur === 'listen' && tab !== 'listen') listenStop();
     cur = tab;
-    ['swipe', 'listen', 'topics'].forEach(function (t) { $('view-' + t).hidden = t !== tab; });
+    ['swipe', 'sent', 'listen', 'topics'].forEach(function (t) { $('view-' + t).hidden = t !== tab; });
     document.querySelectorAll('.tabs button').forEach(function (b) { b.classList.toggle('on', b.dataset.tab === tab); });
     if (tab === 'swipe') { if (!queue.length) buildQueue(false); renderSwipe(); }
     if (tab === 'listen') { L.list = []; listBuild(); renderListen(); $('topicLabel').textContent = S.topic < 0 ? 'All topics' : CATS[S.topic]; }
+    if (tab === 'sent') { renderSent(); $('topicLabel').textContent = 'Build a sentence'; }
     if (tab === 'topics') { renderTopics(); $('topicLabel').textContent = 'Topics'; }
   }
   document.querySelector('.tabs').addEventListener('click', function (e) {

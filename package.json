@@ -4,7 +4,7 @@
   "private": true,
   "description": "Thai vocabulary flashcards with tone-aware cards (Android via Capacitor)",
   "scripts": {
-    "words": "python3 -I tools/build_words.py && cp node_modules/@capacitor/core/dist/capacitor.js www/capacitor.js",
+    "words": "python3 -I tools/build_words.py && node tools/check_sentences.js && cp node_modules/@capacitor/core/dist/capacitor.js www/capacitor.js",
     "sync": "npm run words && cap sync android",
     "apk": "npm run sync && cd android && ./gradlew assembleDebug"
   },

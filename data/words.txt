@@ -625,7 +625,7 @@
 กุญ/แจ|gun-jae|key
 ไฟ|fai|fire / light
 ไฟ/ฟ้า|fai-fáa|electricity
-สะ/บู่|sà-bùu|soap
+ส/บู่|sà-bùu|soap
 แปรง/สี/ฟัน|bpraeng-sǐi-fan|toothbrush
 ยา/สี/ฟัน|yaa-sǐi-fan|toothpaste
 ผ้า/เช็ด/ตัว|phâa-chét-dtua|towel
@@ -672,7 +672,7 @@
 สี่/แยก|sìi-yâaek|intersection
 สะ/พาน|sà-phaan|bridge
 ไฟ/แดง|fai-daeng|traffic light
-สะ/ถา/นี|sà-thǎa-nii|station
+ส/ถา/นี|sà-thǎa-nii|station
 *สนามบิน|sà-nǎam-bin|airport
 ท่า/เรือ|thâa-ruea|pier
 *รถเมล์|rót-mee|bus
@@ -730,6 +730,8 @@
 ฟรี|frii|free
 # Small words & connectors
 อีก|ìik|more / again
+หน่อย|nàwy|please / a bit (softens a request)
+กัน|gan|each other / together
 แค่|khâae|only / just
 ด้วย|dûai|also / together
 ด้วย/กัน|dûai-gan|together
