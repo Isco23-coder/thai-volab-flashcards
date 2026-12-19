@@ -8,12 +8,19 @@
     H: { n: 'High', c: '#fbbf24', p: 'M4 11 Q20 12 36 5', e: [36, 5], ex: 'ม้า', exr: 'máa' },
     R: { n: 'Rising', c: '#c084fc', p: 'M4 16 Q14 24 36 4', e: [36, 4], ex: 'หมา', exr: 'mǎa' }
   };
+  var CAP = window.Capacitor;
+  var NATIVE = !!(CAP && CAP.isNativePlatform && CAP.isNativePlatform());
+  function plug(name) {
+    if (!NATIVE) return null;
+    if (CAP.Plugins && CAP.Plugins[name]) return CAP.Plugins[name];
+    return new Proxy({}, { get: function (t, m) { return function (o) { return CAP.nativePromise(name, m, o || {}); }; } });
+  }
   var DAY = 86400000, STEPS = [0, 1, 2, 4, 8, 16, 32, 64];
   var $ = function (id) { return document.getElementById(id); };
 
   // ---------- state ----------
   var KEY = 'thaiVocab.v1';
-  var S = { box: {}, due: {}, streak: 0, last: '', topic: -1, auto: true, rate: 0.8 };
+  var S = { box: {}, due: {}, streak: 0, last: '', topic: -1, auto: true, rate: 0.8, lastCheck: 0 };
   try { Object.assign(S, JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) {}
   function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} }
   function today() { return new Date().toISOString().slice(0, 10); }
@@ -50,7 +57,7 @@
   }
   if (hasTTS) { pickVoice(); speechSynthesis.onvoiceschanged = pickVoice; }
   var warned = false;
-  var NTTS = window.Capacitor && window.Capacitor.Plugins && window.Capacitor.Plugins.TextToSpeech;
+  var NTTS = plug('TextToSpeech');
   var thOK = null, seq = 0;
   function installHint(msg) {
     var t = $('toast'); t.onclick = function () { t.hidden = true; try { NTTS.openInstall(); } catch (e) {} };
@@ -248,7 +255,10 @@
       rows += '<div class="cr' + (S.topic === i ? ' sel' : '') + '"><div class="t">' + name + ' <small>' + c[i].k + ' / ' + c[i].n + '</small></div>' +
         '<div class="bar"><i style="width:' + (c[i].k / c[i].n * 100) + '%"></i></div><div class="b"><button class="p" data-study="' + i + '">Study</button><button data-browse="' + i + '">Browse</button></div></div>';
     });
-    $('topicsBody').innerHTML = guide + '<div class="cats">' + rows + '</div>';
+    var about = '<div class="about"><h4>ABOUT THIS APP</h4><div class="v">Thai Vocab ' + (info ? 'v' + info.versionName : '(web)') + '</div><div class="b"><button id="chkUpd">Check for updates</button><button id="tstSnd">Test sound</button></div></div>';
+    $('topicsBody').innerHTML = guide + '<div class="cats">' + rows + '</div>' + about;
+    $('chkUpd').onclick = function () { checkUpdate(true); };
+    $('tstSnd').onclick = soundTest;
   }
   $('topicsBody').addEventListener('click', function (e) {
     var t = e.target.closest('[data-tone]'), s = e.target.closest('[data-study]'), b = e.target.closest('[data-browse]');
@@ -299,7 +309,89 @@
     var b = e.target.closest('button'); if (b) show(b.dataset.tab);
   });
 
+  // ---------- updates & diagnostics ----------
+  var UPD = plug('AppUpdate'), info = null, remote = null;
+  var BASE = 'https://raw.githubusercontent.com/isco23-coder/thai-volab-flashcards/claude/affectionate-franklin-jn313o/releases/';
+  function sheet(html, wire) {
+    $('panel').innerHTML = html; $('sheet').hidden = false;
+    if (wire) wire($('panel'));
+  }
+  function closeSheet() { $('sheet').hidden = true; }
+  async function loadInfo() {
+    if (UPD) { try { info = await UPD.getInfo(); } catch (e) {} }
+    return info;
+  }
+  async function checkUpdate(manual) {
+    await loadInfo();
+    if (!UPD || !info) { if (manual) toast('Updates work inside the Android app only'); return; }
+    try {
+      var r = await fetch(BASE + 'version.json?t=' + Date.now(), { cache: 'no-store' });
+      if (!r.ok) throw new Error('status ' + r.status);
+      remote = await r.json();
+    } catch (e) { if (manual) toast('Could not reach the update server. Check your internet.'); return; }
+    S.lastCheck = Date.now(); save();
+    if (remote.versionCode > info.versionCode) {
+      $('updBtn').hidden = false;
+      if (manual) offerUpdate(); else toast('Update available: v' + remote.versionName + '. Tap "Update".');
+    } else {
+      $('updBtn').hidden = true;
+      if (manual) toast("You're up to date (v" + info.versionName + ")");
+    }
+  }
+  function offerUpdate(msg) {
+    sheet('<h3>Update to v' + remote.versionName + '</h3><p>' + (msg || (remote.notes || 'A new version is ready.') + '\nYou have v' + info.versionName + '. Your progress is kept.') + '</p>' +
+      '<div class="btns"><button id="uLater">Later</button><button id="uGo" class="p">Update now</button></div>', function () {
+      $('uLater').onclick = closeSheet; $('uGo').onclick = startUpdate;
+    });
+  }
+  async function startUpdate() {
+    await loadInfo();
+    if (!info.canInstall) {
+      sheet('<h3>One-time permission</h3><p>Android needs your OK before this app can install its own updates.\nTap "Open settings", switch on "Allow from this source", press Back, then tap Update now again.</p>' +
+        '<div class="btns"><button id="uLater">Cancel</button><button id="uSet" class="p">Open settings</button></div>', function () {
+        $('uLater').onclick = closeSheet;
+        $('uSet').onclick = function () { UPD.openInstallSettings(); offerUpdate('After allowing it in settings, tap Update now.'); };
+      });
+      return;
+    }
+    sheet('<h3>Downloading v' + remote.versionName + '...</h3><div class="bar"><i id="uBar" style="width:0%"></i></div><p id="uTxt">Starting</p>');
+    var h = null;
+    try {
+      if (UPD.addListener) h = await UPD.addListener('progress', function (e) { var b = $('uBar'); if (b) { b.style.width = e.percent + '%'; $('uTxt').textContent = e.percent + '%'; } });
+      await UPD.downloadAndInstall({ url: BASE + 'thai-vocab.apk?t=' + Date.now() });
+      sheet('<h3>Almost done</h3><p>Android is asking you to install the update. Tap "Install" in the Android window. The app will restart.</p><div class="btns"><button id="uLater">Close</button></div>', function () { $('uLater').onclick = closeSheet; });
+    } catch (e) {
+      var m = (e && e.message) || String(e);
+      if (m === 'install_not_allowed') return startUpdate();
+      sheet('<h3>Update failed</h3><p>' + m + '</p><div class="btns"><button id="uLater">Close</button><button id="uGo" class="p">Try again</button></div>', function () { $('uLater').onclick = closeSheet; $('uGo').onclick = startUpdate; });
+    } finally { if (h && h.remove) h.remove(); }
+  }
+  $('updBtn').onclick = function () { if (remote) offerUpdate(); else checkUpdate(true); };
+
+  async function soundTest() {
+    var out = [];
+    out.push('Engine: ' + (NTTS ? 'Android native' : hasTTS ? 'browser' : 'none'));
+    if (NTTS) {
+      try {
+        var l = await NTTS.getSupportedLanguages();
+        var th = (l.languages || []).filter(function (x) { return /^th/i.test(x); });
+        out.push('Thai voice: ' + (th.length ? 'installed (' + th.join(', ') + ')' : 'NOT installed'));
+      } catch (e) { out.push('Voice list error: ' + ((e && e.message) || e)); }
+      try {
+        await NTTS.speak({ text: 'สวัสดี', lang: 'th-TH', rate: 0.8, pitch: 1.0, volume: 1.0, category: 'ambient', queueStrategy: 0 });
+        out.push('Playback: finished (you should have heard "sawatdee")');
+      } catch (e) { out.push('Playback error: ' + ((e && e.message) || e)); }
+    } else if (hasTTS) {
+      pickVoice(); out.push('Thai browser voice: ' + (voice ? voice.name : 'none'));
+    }
+    sheet('<h3>Sound test</h3><p>' + out.join('\n') + '\n\nIf Thai is not installed: Settings > Text-to-speech > Google Speech Services > Install voice data > Thai.</p>' +
+      '<div class="btns"><button id="uLater">Close</button>' + (NTTS ? '<button id="uGo" class="p">Install Thai voice</button>' : '') + '</div>', function () {
+      $('uLater').onclick = closeSheet; if ($('uGo')) $('uGo').onclick = function () { try { NTTS.openInstall(); } catch (e) {} };
+    });
+  }
+
   // ---------- go ----------
   renderHeader(); buildQueue(false); show('swipe');
+  loadInfo().then(function () { if (UPD && Date.now() - (S.lastCheck || 0) > 6 * 3600 * 1000) checkUpdate(false); });
   if ('serviceWorker' in navigator && location.protocol.indexOf('http') === 0) navigator.serviceWorker.register('sw.js').catch(function () {});
 })();

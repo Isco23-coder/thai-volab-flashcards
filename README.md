@@ -12,6 +12,10 @@ Android flashcard app for everyday Thai vocabulary, with tones front and centre.
 ## Install
 Download `releases/thai-vocab.apk` to your Android phone and open it (allow "install unknown apps" for your browser/files app when asked). It is a debug-signed build.
 
+## Updating
+The app updates itself: Topics > About this app > **Check for updates** (it also checks on launch and shows a green "Update" button). It reads `releases/version.json` and `releases/thai-vocab.apk` from this repo's branch on GitHub, downloads the APK and hands it to Android's installer. First time only, Android asks you to allow the app to install updates.
+To publish a new version: bump `releases/version.json`, run `npm run apk`, copy `android/app/build/outputs/apk/debug/app-debug.apk` to `releases/thai-vocab.apk`, commit and push. All builds are signed with the same key (`android/app/thai-vocab-debug.keystore`, the standard public Android debug key) so each one installs over the last.
+
 ## Develop
 ```
 npm install

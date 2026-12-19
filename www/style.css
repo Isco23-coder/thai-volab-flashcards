@@ -90,3 +90,19 @@ main{flex:1;min-height:0;position:relative}
 .toast[hidden]{display:none}
 .t-M{color:var(--mid)}.t-L{color:var(--low)}.t-F{color:var(--fall)}.t-H{color:var(--high)}.t-R{color:var(--rise)}
 @media (max-height:640px){.big{font-size:60px!important}.rom{font-size:21px}.tn svg{width:38px;height:24px}}
+
+.chip.upd{background:#14301f;color:#4ade80}
+.sheet{position:absolute;inset:0;background:rgba(0,0,0,.6);z-index:8;display:flex;align-items:flex-end}
+.sheet[hidden]{display:none}
+.panel{width:100%;background:var(--card);border-radius:22px 22px 0 0;padding:20px 20px max(env(safe-area-inset-bottom),18px);line-height:1.5}
+.panel h3{font-size:18px;margin-bottom:6px}
+.panel p{color:var(--mute);font-size:13.5px;margin-bottom:10px;white-space:pre-line}
+.panel .btns{display:flex;gap:10px;margin-top:12px}
+.panel .btns button{flex:1;padding:13px;border-radius:12px;font-weight:700;background:var(--card2);color:#c4b5fd}
+.panel .btns button.p{background:var(--accent);color:#16131f}
+.panel .bar{margin:12px 0}
+.about{margin:0 18px 24px;background:var(--card);border-radius:16px;padding:14px}
+.about h4{font-size:12px;color:var(--mute);font-weight:600;margin-bottom:4px}
+.about .v{font-size:15px;font-weight:700;margin-bottom:10px}
+.about .b{display:flex;gap:8px}
+.about .b button{flex:1;padding:10px;border-radius:10px;font-weight:700;font-size:13px;background:var(--card2);color:#c4b5fd}
