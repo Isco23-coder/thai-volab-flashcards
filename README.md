@@ -2,7 +2,7 @@
 
 Android flashcard app for everyday Thai vocabulary, with tones front and centre.
 
-- **764 everyday words** in 18 topics (greetings, food, numbers, getting around, shopping, body, family, time, ...). No daily limit: study as many as you like.
+- **1,052 everyday words** in 29 topics (greetings, food, numbers, getting around, shopping, body, family, time, ...). No daily limit: study as many as you like.
 - **Tone-aware cards**: every syllable is coloured by tone (mid / low / falling / high / rising) with a pitch-contour icon and tone marks in the romanization (à low, â falling, á high, ǎ rising, no mark = mid).
 - **Swipe** right for "got it", left for "still learning". Spaced repetition brings words back at growing intervals.
 - **Listen** mode plays words aloud (Thai, then optionally the English), for shadowing.

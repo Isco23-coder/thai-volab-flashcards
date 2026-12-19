@@ -367,7 +367,11 @@
     sheet('<h3>Downloading v' + remote.versionName + '...</h3><div class="bar"><i id="uBar" style="width:0%"></i></div><p id="uTxt">Starting</p>');
     var h = null;
     try {
-      if (UPD.addListener) h = await UPD.addListener('progress', function (e) { var b = $('uBar'); if (b) { b.style.width = e.percent + '%'; $('uTxt').textContent = e.percent + '%'; } });
+      // progress bar is optional: never let it block the download
+      try {
+        var hp = UPD.addListener && UPD.addListener('progress', function (e) { var b = $('uBar'); if (b) { b.style.width = e.percent + '%'; $('uTxt').textContent = e.percent + '%'; } });
+        if (hp && hp.then) hp.then(function (x) { h = x; }, function () {});
+      } catch (e) {}
       await UPD.downloadAndInstall({ url: BASE + 'thai-vocab.apk?t=' + Date.now() });
       sheet('<h3>Almost done</h3><p>Android is asking you to install the update. Tap "Install" in the Android window. The app will restart.</p><div class="btns"><button id="uLater">Close</button></div>', function () { $('uLater').onclick = closeSheet; });
     } catch (e) {

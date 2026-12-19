@@ -1,22 +1,22 @@
 # Greetings & politeness
 *สวัสดี|sà-wàt-dii|hello / goodbye
-ขอบ/คุณ|kàwp-kun|thank you
-ขอบ/คุณ/มาก|kàwp-kun-mâak|thank you very much
-ขอบ/ใจ|kàwp-jai|thanks (casual)
-ขอ/โทษ|kǎw-tôot|sorry / excuse me
-โทษ/ที|tôot-tii|sorry (casual)
+ขอบ/คุณ|khàwp-khun|thank you
+ขอบ/คุณ/มาก|khàwp-khun-mâak|thank you very much
+ขอบ/ใจ|khàwp-jai|thanks (casual)
+ขอ/โทษ|khǎw-thôot|sorry / excuse me
+โทษ/ที|thôot-thii|sorry (casual)
 ไม่/เป็น/ไร|mâi-bpen-rai|never mind / you're welcome
 ยิน/ดี/ต้อน/รับ|yin-dii-dtâwn-ráp|welcome
-ยิน/ดี/ที่/ได้/รู้/จัก|yin-dii-tîi-dâai-rúu-jàk|nice to meet you
+ยิน/ดี/ที่/ได้/รู้/จัก|yin-dii-thîi-dâai-rúu-jàk|nice to meet you
 ยิน/ดี/ด้วย|yin-dii-dûai|congratulations
 ลา/ก่อน|laa-gàwn|goodbye
 โชค/ดี|chôok-dii|good luck
 ส/บาย/ดี|sà-baai-dii|fine / well
 ส/บาย/ดี/ไหม|sà-baai-dii-mǎi|how are you?
 *ราตรีสวัสดิ์|raa-dtrii-sà-wàt|good night
-ครับ|kráp|polite particle (male)
-ค่ะ|kâ|polite particle (female, statement)
-คะ|ká|polite particle (female, question)
+ครับ|khráp|polite particle (male)
+ค่ะ|khâ|polite particle (female, statement)
+คะ|khá|polite particle (female, question)
 นะ|ná|softener ("okay?", "please")
 ใช่|châi|yes / correct
 ไม่|mâi|no / not
@@ -30,49 +30,49 @@
 เถอะ|thòe|let's / please do
 *กรุณา|gà-rú-naa|please (formal)
 เชิญ|choen|please (go ahead) / invite
-ขอ|kǎw|to ask for
-ขอ/ถาม|kǎw-thǎam|may I ask
+ขอ|khǎw|to ask for
+ขอ/ถาม|khǎw-thǎam|may I ask
 เจอ|joe|to meet / find
 เจอ/กัน|joe-gan|see you
 ช่วย|chûai|help
 ช่วย/ด้วย|chûai-dûai|help! / please help
-โอ/เค|oo-kee|OK
+โอ/เค|oo-khee|OK
 ได้/เลย|dâai-loei|sure / go ahead
 ไม่/เอา|mâi-ao|no thanks
 ระ/วัง|rá-wang|be careful
 อย่า|yàa|don't
 อย่า/ลืม|yàa-luuem|don't forget
 ห้าม|hâam|forbidden
-เข้า/ใจ|kâo-jai|understand
-ไม่/เข้า/ใจ|mâi-kâo-jai|don't understand
+เข้า/ใจ|khâo-jai|understand
+ไม่/เข้า/ใจ|mâi-khâo-jai|don't understand
 รู้|rúu|know
 ไม่/รู้|mâi-rúu|don't know
 รู้/แล้ว|rúu-láew|already know
-อีก/ครั้ง|ìik-kráng|once more
-สัก/ครู่|sàk-krûu|a moment
+อีก/ครั้ง|ìik-khráng|once more
+สัก/ครู่|sàk-khrûu|a moment
 รอ|raw|wait
 ลอง|lawng|try
 # Pronouns & questions
 ฉัน|chǎn|I (neutral / female)
-ผม|pǒm|I (male)
+ผม|phǒm|I (male)
 เรา|rao|we / I (casual)
-คุณ|kun|you
-เขา|kǎo|he / she / they
+คุณ|khun|you
+เขา|khǎo|he / she / they
 มัน|man|it
 เธอ|thoe|you / she (casual)
 ท่าน|thâan|you / he / she (respectful)
 หนู|nǔu|I / you (child, or to elders)
-พวก/เรา|pûak-rao|we (group)
-พวก/เขา|pûak-kǎo|they
+พวก/เรา|phûak-rao|we (group)
+พวก/เขา|phûak-khǎo|they
 ตัว/เอง|dtua-eeng|oneself
-ใคร|krai|who
+ใคร|khrai|who
 อะ/ไร|à-rai|what
-ที่/ไหน|tîi-nǎi|where
+ที่/ไหน|thîi-nǎi|where
 เมื่อ/ไหร่|mûea-rài|when
-ทำ/ไม|tam-mai|why
+ทำ/ไม|tham-mai|why
 อย่าง/ไร|yàang-rai|how
 ยัง/ไง|yang-ngai|how (casual)
-เท่า/ไหร่|tâo-rài|how much
+เท่า/ไหร่|thâo-rài|how much
 กี่|gìi|how many
 ไหน|nǎi|which
 นี่|nîi|this (one)
@@ -80,8 +80,8 @@
 โน่น|nôon|that (one over there)
 นี้|níi|this (before noun)
 นั้น|nán|that (before noun)
-ที่/นี่|tîi-nîi|here
-ที่/นั่น|tîi-nân|there
+ที่/นี่|thîi-nîi|here
+ที่/นั่น|thîi-nân|there
 ทั้ง/หมด|tháng-mòt|all
 บาง|baang|some
 หลาย|lǎai|many / several
@@ -112,17 +112,17 @@
 แสน|sǎaen|hundred thousand
 ล้าน|láan|million
 ครึ่ง|khrûeng|half
-ที่/หนึ่ง|tîi-nùeng|first
+ที่/หนึ่ง|thîi-nùeng|first
 นิด/หน่อย|nít-nàwy|a little
 มาก|mâak|very / a lot
 น้อย|náwy|few / little
 เยอะ|yé|a lot (casual)
 ทั้ง/สอง|tháng-sǎawng|both
 คู่|khûu|pair / couple
-ครั้ง|kráng|time (occasion)
+ครั้ง|khráng|time (occasion)
 อัน|an|piece (general classifier)
 ตัว|dtua|body / animal classifier
-คน|kon|person
+คน|khon|person
 ชิ้น|chín|piece (of food)
 แก้ว|gâew|glass
 ขวด|khùat|bottle
@@ -184,7 +184,7 @@
 ซอส|sâwt|sauce
 *ขนม|khà-nǒm|snack / sweets
 *ขนมปัง|khà-nǒm-bpang|bread
-เค้ก|kéek|cake
+เค้ก|khéek|cake
 ซุป|súp|soup
 ต้ม|dtôm|boil
 ต้ม/ยำ|dtôm-yam|tom yum soup
@@ -253,8 +253,8 @@
 แปรง/ฟัน|bpraeng-fan|brush teeth
 ล้าง|láang|wash
 ซัก|sák|wash (clothes)
-ทำ|tam|do / make
-ทำ/งาน|tam-ngaan|work
+ทำ|tham|do / make
+ทำ/งาน|tham-ngaan|work
 เรียน|rian|study
 อ่าน|àan|read
 เขียน|khǐan|write
@@ -314,7 +314,7 @@
 กลับ|glàp|return
 ถึง|thǔeng|arrive
 ออก|àwk|go out
-เข้า|kâo|enter
+เข้า|khâo|enter
 ขึ้น|khûen|go up / board
 ลง|long|go down / get off
 เลี้ยว|líao|turn
@@ -442,7 +442,7 @@
 อา/ทิตย์|aa-thít|week / Sunday
 เดือน|duean|month
 ปี|bpii|year
-ปี/ที่/แล้ว|bpii-tîi-láew|last year
+ปี/ที่/แล้ว|bpii-thîi-láew|last year
 เมื่อ/คืน|mûea-khuuen|last night
 วัน/ที่|wan-thîi|date
 วัน/เกิด|wan-gòet|birthday
@@ -459,7 +459,7 @@
 เดี๋ยว/นี้|dǐao-níi|right now
 เมื่อ/กี้|mûea-gîi|a moment ago
 บ่อย|bàwy|often
-บาง/ครั้ง|baang-kráng|sometimes
+บาง/ครั้ง|baang-khráng|sometimes
 เคย|khoei|have ever
 ไม่/เคย|mâi-khoei|never
 ก่อน|gàwn|before
@@ -469,7 +469,7 @@
 จะ|jà|will
 *ตลอด|dtà-làwt|always / throughout
 ทุก/วัน|thúk-wan|every day
-ทุก/คน|thúk-kon|everyone
+ทุก/คน|thúk-khon|everyone
 อา/ทิตย์/หน้า|aa-thít-nâa|next week
 # Weather & nature
 ฝน|fǒn|rain
@@ -558,10 +558,10 @@
 แผล|phlǎae|wound
 หวัด|wàt|a cold
 # Family & people
-ผู้/ชาย|pûu-chaai|man
-ผู้/หญิง|pûu-yǐng|woman
+ผู้/ชาย|phûu-chaai|man
+ผู้/หญิง|phûu-yǐng|woman
 เด็ก|dèk|child
-ผู้/ใหญ่|pûu-yài|adult
+ผู้/ใหญ่|phûu-yài|adult
 พ่อ|phâw|father
 แม่|mâe|mother
 ลูก|lûuk|child (offspring)
@@ -585,9 +585,9 @@
 เมีย|mia|wife (informal)
 แฟน|faen|boyfriend / girlfriend
 เพื่อน|phûean|friend
-ครอบ/ครัว|krâwp-krua|family
+ครอบ/ครัว|khrâwp-khrua|family
 *ญาติ|yâat|relative
-ครู|kruu|teacher
+ครู|khruu|teacher
 นัก/เรียน|nák-rian|student
 *ตำรวจ|dtam-rùat|police
 ท/หาร|thá-hǎan|soldier
@@ -595,10 +595,10 @@
 เจ้า/นาย|jâo-naai|boss
 เจ้า/ของ|jâo-khǎawng|owner
 ลูก/ค้า|lûuk-kháa|customer
-คน/ขับ/รถ|kon-khàp-rót|driver
+คน/ขับ/รถ|khon-khàp-rót|driver
 ช่าง|châng|technician
 นัก/ท่อง/เที่ยว|nák-thâwng-thîao|tourist
-คน/ไทย|kon-thai|Thai person
+คน/ไทย|khon-thai|Thai person
 *ชาวต่างชาติ|chaao-dtàang-châat|foreigner
 ฝ/รั่ง|fà-râng|Westerner
 # Home & objects
@@ -606,7 +606,7 @@
 ห้อง|hâwng|room
 ห้อง/นอน|hâwng-nawn|bedroom
 ห้อง/น้ำ|hâwng-náam|bathroom / toilet
-ห้อง/ครัว|hâwng-krua|kitchen
+ห้อง/ครัว|hâwng-khrua|kitchen
 ประ/ตู|bprà-dtuu|door
 หน้า/ต่าง|nâa-dtàang|window
 โต๊ะ|dtó|table
@@ -688,7 +688,7 @@
 ห้อง/พัก|hâwng-phák|hotel room
 ธ/นา/คาร|thá-naa-khaan|bank
 โรง/เรียน|roong-rian|school
-ที่/ทำ/งาน|tîi-tam-ngaan|workplace
+ที่/ทำ/งาน|thîi-tham-ngaan|workplace
 ห้าง|hâang|shopping mall
 *ตลาด|dtà-làat|market
 ร้าน/สะ/ดวก/ซื้อ|ráan-sà-dùak-súue|convenience store
@@ -778,5 +778,304 @@
 ไฟ/ไหม้|fai-mâi|fire!
 ข/โมย|khà-mooi|thief
 หลง/ทาง|lǒng-thaang|lost (way)
-ทำ/หาย|tam-hǎai|lost (item)
+ทำ/หาย|tham-hǎai|lost (item)
 ไม่/ส/บาย|mâi-sà-baai|unwell
+# Useful phrases
+ไม่/มี/ปัญ/หา|mâi-mii-bpan-hǎa|no problem
+เป็น/อะ/ไร/ไหม|bpen-à-rai-mǎi|are you okay?
+ชื่อ|chûue|name
+ชื่อ/อะ/ไร|chûue-à-rai|what's your name?
+อา/ยุ|aa-yú|age
+อา/ยุ/เท่า/ไหร่|aa-yú-thâo-rài|how old are you?
+มา/จาก/ไหน|maa-jàak-nǎi|where are you from?
+อยู่/ที่/ไหน|yùu-thîi-nǎi|where is it?
+ไป/ไหน|bpai-nǎi|where are you going?
+กิน/ข้าว/หรือ/ยัง|gin-khâao-rǔue-yang|have you eaten yet?
+พูด/อีก/ที|phûut-ìik-thii|say it again
+*พูดช้าๆ|phûut-cháa-cháa|please speak slowly
+หมาย/ความ/ว่า/อะ/ไร|mǎai-khwaam-wâa-à-rai|what does it mean?
+ภา/ษา/ไทย/เรียก/ว่า/อะ/ไร|phaa-sǎa-thai-rîak-wâa-à-rai|what is this called in Thai?
+เก่ง/มาก|gèng-mâak|very good! / well done
+ขอ/บิล|khǎw-bin|the bill, please
+เอา/อัน/นี้|ao-an-níi|I'll take this one
+ลด/ได้/ไหม|lót-dâai-mǎi|can you give a discount?
+แพง/ไป|phaeng-bpai|too expensive
+ห้อง/น้ำ/อยู่/ที่/ไหน|hâwng-náam-yùu-thîi-nǎi|where is the toilet?
+เผ็ด/นิด/หน่อย|phèt-nít-nàwy|a little spicy
+อ/ร่อย/มาก|à-râwy-mâak|very delicious
+ฝัน/ดี|fǎn-dii|sweet dreams
+เดิน/ทาง/ปลอด/ภัย|doen-thaang-bplàwt-phai|have a safe trip
+ไม่/ต้อง|mâi-dtâwng|no need
+จริง/เหรอ|jing-rǒe|really?
+แน่/ใจ|nâe-jai|sure
+ไม่/แน่/ใจ|mâi-nâe-jai|not sure
+เห็น/ด้วย|hěn-dûai|agree
+ไม่/เห็น/ด้วย|mâi-hěn-dûai|disagree
+ยัง/ไม่/ได้|yang-mâi-dâai|not yet
+เรียบ/ร้อย|rîap-ráwy|done / all set
+เดี๋ยว/ก่อน|dǐao-gàwn|wait a moment
+รอ/แป๊บ/หนึ่ง|raw-bpáep-nùeng|wait a second
+# Work & office
+งาน|ngaan|work / job
+ประ/ชุม|bprà-chum|meeting
+เพื่อน/ร่วม/งาน|phûean-rûam-ngaan|colleague
+เงิน/เดือน|ngoen-duean|salary
+*สมัคร|sà-màk|apply / sign up
+ลา/ออก|laa-àwk|resign
+ลา/ป่วย|laa-bpùai|sick leave
+เข้า/งาน|khâo-ngaan|start work
+เลิก/งาน|lôek-ngaan|finish work
+มา/สาย|maa-sǎai|be late
+ตรง/เว/ลา|dtrong-wee-laa|on time
+อี/เมล|ii-meel|email
+*เอกสาร|èek-gà-sǎan|document
+หัว/หน้า|hǔa-nâa|boss / supervisor
+ลูก/น้อง|lûuk-náwng|team member (junior)
+*บริษัท|baw-rí-sàt|company
+โครง/การ|khroong-gaan|project
+ปัญ/หา|bpan-hǎa|problem
+แก้|gâe|fix / solve
+แก้/ไข|gâe-khǎi|correct / fix
+ส่ง/งาน|sòng-ngaan|hand in work
+นัด|nát|appointment / make a date
+ยก/เลิก|yók-lôek|cancel
+เลื่อน|lûean|postpone
+ค้า/ขาย|kháa-khǎai|trade / do business
+อา/ชีพ|aa-chîip|occupation
+พ/นัก/งาน|phá-nák-ngaan|employee
+ผู้/จัด/การ|phûu-jàt-gaan|manager
+เล/ขา|lee-khǎa|secretary
+*คอมพิวเตอร์|khawm-phiu-dtôe|computer
+# Phone & internet
+*เบอร์โทร|boe-thoo|phone number
+ข้อ/ความ|khâw-khwaam|message
+*อินเทอร์เน็ต|in-thoe-nét|internet
+ไว/ไฟ|wai-fai|wifi
+ร/หัส|rá-hàt|code / PIN
+ร/หัส/ผ่าน|rá-hàt-phàan|password
+แอป|àep|app
+แบต|bàet|battery
+*ชาร์จแบต|cháat-bàet|charge the battery
+ถ่าย/รูป|thàai-rûup|take a photo
+รูป|rûup|picture / photo
+วิ/ดี/โอ|wí-dii-oo|video
+เพลง|phleeng|song
+หนัง|nǎng|movie
+เกม|geem|game
+ไลน์|lai|LINE (chat app)
+*แชท|cháet|chat (online)
+ค้น/หา|khón-hǎa|search
+เปิด/ไฟ|bpòet-fai|turn on the light
+ปิด/ไฟ|bpìt-fai|turn off the light
+เสีย|sǐa|broken / spoiled
+พัง|phang|broken / collapsed
+# Travel & hotel
+เดิน/ทาง|doen-thaang|travel / journey
+ท่อง/เที่ยว|thâwng-thîao|tourism / sightseeing
+จอง|jawng|book / reserve
+กระ/เป๋า/เดิน/ทาง|grà-bpǎo-doen-thaang|suitcase
+หนัง/สือ/เดิน/ทาง|nǎng-sǔue-doen-thaang|passport
+วี/ซ่า|wii-sâa|visa
+แผน/ที่|phǎen-thîi|map
+ที่/พัก|thîi-phák|accommodation
+ห้อง/เดี่ยว|hâwng-dìao|single room
+ห้อง/คู่|hâwng-khûu|double room
+อา/หาร/เช้า|aa-hǎan-cháao|breakfast
+อา/หาร/กลาง/วัน|aa-hǎan-glaang-wan|lunch
+อา/หาร/เย็น|aa-hǎan-yen|dinner
+*สระว่ายน้ำ|sà-wâai-náam|swimming pool
+ว่าย/น้ำ|wâai-náam|swim
+ชาย/หาด|chaai-hàat|beach
+นวด|nûat|massage
+ขึ้น/รถ|khûen-rót|get in (a vehicle)
+ลง/รถ|long-rót|get off / out
+ต่อ/รถ|dtàw-rót|change vehicles
+ค่า/โดย/สาร|khâa-dooi-sǎan|fare
+*มิเตอร์|mí-dtôe|taxi meter
+รถ/ติด|rót-dtìt|traffic jam
+ไป/ส่ง|bpai-sòng|drop off
+ไป/รับ|bpai-ráp|pick up
+ทาง/ด่วน|thaang-dùan|expressway
+ด่วน|dùan|urgent / express
+ปั๊ม/น้ำ/มัน|bpám-náam-man|petrol station
+ทาง/ออก|thaang-àwk|exit
+ทาง/เข้า|thaang-khâo|entrance
+ชั้น|chán|floor / level
+ลิฟต์|líp|lift / elevator
+บัน/ได|ban-dai|stairs
+# Clothes
+เสื้อ/ผ้า|sûea-phâa|clothes
+เสื้อ/ยืด|sûea-yûuet|T-shirt
+เสื้อ/เชิ้ต|sûea-chóet|button shirt
+เสื้อ/กัน/หนาว|sûea-gan-nǎao|jacket / sweater
+กาง/เกง/ขา/สั้น|gaang-geeng-khǎa-sân|shorts
+เข็ม/ขัด|khěm-khàt|belt
+รอง/เท้า/แตะ|rawng-tháo-dtàe|sandals
+ชุด/ว่าย/น้ำ|chút-wâai-náam|swimsuit
+ผ้า/พัน/คอ|phâa-phan-khaw|scarf
+แหวน|wǎen|ring
+สร้อย|sâwy|necklace
+ต่าง/หู|dtàang-hǔu|earrings
+ถอด|thàwt|take off (clothes)
+ซัก/ผ้า|sák-phâa|do the laundry
+รีด/ผ้า|rîit-phâa|iron clothes
+*ขนาด|khà-nàat|size
+ใหญ่/ไป|yài-bpai|too big
+เล็ก/ไป|lék-bpai|too small
+หน้า/ตา|nâa-dtaa|looks / appearance
+# Kitchen & cooking
+ทำ/อา/หาร|tham-aa-hǎan|cook
+หุง/ข้าว|hǔng-khâao|cook rice
+หั่น|hàn|slice / chop
+ตัด|dtàt|cut
+ปอก|bpàwk|peel
+ผ/สม|phà-sǒm|mix
+ชิม|chim|taste (try)
+แช่/เย็น|châe-yen|chill / refrigerate
+เตา|dtao|stove
+หม้อ/หุง/ข้าว|mâw-hǔng-khâao|rice cooker
+เขียง|khǐang|cutting board
+กา/ต้ม/น้ำ|gaa-dtôm-náam|kettle
+สุก|sùk|cooked / ripe
+ดิบ|dìp|raw / unripe
+ไหม้|mâi|burnt
+เน่า|nâo|rotten
+สด|sòt|fresh
+หอม|hǎwm|fragrant / smells good
+เหม็น|měn|smelly
+# More verbs
+เปลี่ยน|bplìan|change
+เลือก|lûueak|choose
+ตัด/สิน/ใจ|dtàt-sǐn-jai|decide
+สอน|sǎawn|teach
+ฝึก|fùek|practise / train
+ซ้อม|sáwm|rehearse / practise
+แปล|bplae|translate
+สะ/กด|sà-gòt|spell
+อ/ธิ/บาย|à-thí-baai|explain
+ตก|dtòk|fall / drop
+ทำ/ตก|tham-dtòk|drop (something)
+ทิ้ง|thíng|throw away
+ยืม|yuuem|borrow
+คืน|khuuen|give back
+ให้/ยืม|hâi-yuuem|lend
+แบ่ง|bàeng|share / divide
+เติม|dtoem|fill up / top up
+นับ|náp|count
+ชั่ง|châng|weigh
+ผูก|phùuk|tie
+ห่อ|hàw|wrap
+ดึง|dueng|pull
+ผลัก|phlàk|push
+กด|gòt|press
+โยน|yoon|throw
+จับ|jàp|catch / hold
+ตี|dtii|hit
+เตะ|dtè|kick
+กอด|gàwt|hug
+จูบ|jùup|kiss
+ทัก/ทาย|thák-thaai|greet
+แนะ/นำ|náe-nam|introduce / recommend
+ช่วย/เหลือ|chûai-lǔea|help / assist
+เชื่อ|chûea|believe
+หวัง|wǎng|hope
+สัญ/ญา|sǎn-yaa|promise
+ตก/ลง|dtòk-long|agree / deal
+เดา|dao|guess
+เบื่อ|bùea|be bored / fed up
+รีบ|rîip|hurry
+ทัน|than|be in time
+พลาด|phlâat|miss (a chance)
+แวะ|wáe|drop by
+พบ|phóp|meet (formal)
+ย้าย|yáai|move (house)
+เช่า|châo|rent
+ซ่อม|sâwm|repair
+ทำ/ความ/สะ/อาด|tham-khwaam-sà-àat|clean up
+กวาด|gwàat|sweep
+ถู|thǔu|mop / rub
+ล้าง/จาน|láang-jaan|wash the dishes
+รด/น้ำ|rót-náam|water (plants)
+เลี้ยง|líang|raise / treat (pay for)
+ไป/เที่ยว|bpai-thîao|go out / take a trip
+# More adjectives
+มืด|mûuet|dark
+*สว่าง|sà-wàang|bright
+กว้าง|gwâang|wide
+แคบ|khâep|narrow
+ลึก|lúek|deep
+ตื้น|dtûuen|shallow
+หนา|nǎa|thick
+บาง|baang|thin (paper, cloth)
+นุ่ม|nûm|soft
+แข็ง|khǎeng|hard
+เปียก|bpìak|wet
+แห้ง|hâeng|dry
+อบ/อุ่น|òp-ùn|warm / cosy
+สุ/ภาพ|sù-phâap|polite
+หยาบ/คาย|yàap-khaai|rude
+*ฉลาด|chà-làat|smart
+โง่|ngôo|stupid
+*ตลก|dtà-lòk|funny
+จริง/จัง|jing-jang|serious
+ใจ/กว้าง|jai-gwâang|generous
+ขี้/อาย|khîi-aai|shy
+ขี้/เหนียว|khîi-nǐao|stingy
+*เป็นมิตร|bpen-mít|friendly
+สะ/ดวก|sà-dùak|convenient
+ยุ่ง/ยาก|yûng-yâak|complicated
+*ปกติ|bpòk-gà-dtì|normal
+พร้อม|phráwm|ready
+แย่|yâe|terrible
+เยี่ยม|yîam|excellent
+สุด/ยอด|sùt-yâwt|awesome
+แน่น|nâen|crowded / tight
+# Hobbies & free time
+อ่าน/หนัง/สือ|àan-nǎng-sǔue|read books
+ดู/หนัง|duu-nǎng|watch a movie
+ฟัง/เพลง|fang-phleeng|listen to music
+เล่น/เกม|lên-geem|play games
+กี/ฬา|gii-laa|sport
+เล่น/กี/ฬา|lên-gii-laa|play sports
+ฟุต/บอล|fút-bawn|football
+วาด/รูป|wâat-rûup|draw / paint
+ทำ/สวน|tham-sǔan|gardening
+ตก/ปลา|dtòk-bplaa|go fishing
+พัก/ผ่อน|phák-phàwn|relax
+นอน/เล่น|nawn-lên|lie around / chill
+ลอย/กระ/ทง|lawy-grà-thong|Loy Krathong festival
+*สงกรานต์|sǒng-graan|Songkran (Thai New Year)
+ปี/ใหม่|bpii-mài|New Year
+# Money & bank
+บัญ/ชี|ban-chii|bank account
+ถอน/เงิน|thǎawn-ngoen|withdraw money
+ฝาก/เงิน|fàak-ngoen|deposit money
+ตู้/เอ/ที/เอ็ม|dtûu-ee-thii-em|ATM
+*บัตร|bàt|card
+*บัตรเครดิต|bàt-khree-dìt|credit card
+ค่า|khâa|fee / cost
+ค่า/เช่า|khâa-châo|rent (payment)
+ค่า/ไฟ|khâa-fai|electricity bill
+ค่า/น้ำ|khâa-náam|water bill
+บาท|bàat|baht
+เหรียญ|rǐan|coin
+*แบงก์|báeng|banknote
+ภา/ษี|phaa-sǐi|tax
+ประ/หยัด|bprà-yàt|save (money) / thrifty
+เก็บ/เงิน|gèp-ngoen|save money / collect payment
+ยืม/เงิน|yuuem-ngoen|borrow money
+หนี้|nîi|debt
+ราย/ได้|raai-dâai|income
+# Months
+*มกราคม|mók-gà-raa-khom|January
+*กุมภาพันธ์|gum-phaa-phan|February
+*มีนาคม|mii-naa-khom|March
+*เมษายน|mee-sǎa-yon|April
+*พฤษภาคม|phrúet-sà-phaa-khom|May
+*มิถุนายน|mí-thù-naa-yon|June
+*กรกฎาคม|gà-rá-gà-daa-khom|July
+*สิงหาคม|sǐng-hǎa-khom|August
+*กันยายน|gan-yaa-yon|September
+*ตุลาคม|dtù-laa-khom|October
+*พฤศจิกายน|phrúet-sà-jì-gaa-yon|November
+*ธันวาคม|than-waa-khom|December
