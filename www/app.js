@@ -340,11 +340,65 @@
     return e.charAt(0).toUpperCase() + e.slice(1);
   }
   function sentThai() { return sentTokens().map(function (t) { return t.th; }).join(''); }
+  function cap(t) { return t.charAt(0) + t.slice(1).toLowerCase(); }
+  function esc(t) { return String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;'); }
+  // Situations: groups of pattern indices, in picker order. Patterns not named in a group go in "More".
+  var GROUPS = [], GROUP_OF = {}, ORDER = [];
+  (window.PAT_GROUPS || []).forEach(function (g) {
+    var idx = g.chips.map(function (c) { return PATS.findIndex(function (x) { return x.chip === c; }); }).filter(function (i) { return i >= 0 && !(i in GROUP_OF); });
+    idx.forEach(function (i) { GROUP_OF[i] = GROUPS.length; });
+    if (idx.length) GROUPS.push({ name: g.name, icon: g.icon, idx: idx });
+  });
+  var rest = PATS.map(function (x, i) { return i; }).filter(function (i) { return !(i in GROUP_OF); });
+  if (rest.length) { rest.forEach(function (i) { GROUP_OF[i] = GROUPS.length; }); GROUPS.push({ name: 'More', icon: '✨', idx: rest }); }
+  GROUPS.forEach(function (g) { ORDER = ORDER.concat(g.idx); });
+  function patText(i) {
+    var p = PATS[i], t = [p.chip, p.en, GROUPS[GROUP_OF[i]].name];
+    Object.keys(p.slots).forEach(function (k) {
+      var s = p.slots[k], lists = s.by ? Object.keys(s.opts).map(function (j) { return s.opts[j]; }) : [s.opts];
+      lists.forEach(function (l) { l.forEach(function (o) { t.push(o[1], o[0]); }); });
+    });
+    return t.join(' ').toLowerCase();
+  }
+  function choosePat(i) {
+    S.pat = i; save(); renderSent(); $('sbody').scrollTop = 0;
+    if (S.auto) speak(sentThai(), 'th-TH');
+  }
+  function openPicker() {
+    var pi = S.pat || 0;
+    sheet('<div class="grab"></div><h3>Choose a pattern</h3>' +
+      '<input id="pSearch" class="psearch" type="search" placeholder="Search: taxi, coffee, price…" autocomplete="off">' +
+      '<div id="pList"></div>', function (el) {
+        el.classList.add('picker');
+        var list = $('pList');
+        function draw() {
+          var q = $('pSearch').value.trim().toLowerCase(), html = '';
+          GROUPS.forEach(function (g) {
+            var hits = g.idx.filter(function (i) { return !q || patText(i).indexOf(q) >= 0; });
+            if (!hits.length) return;
+            html += '<div class="pgrp">' + g.icon + ' ' + esc(g.name) + '</div><div class="pchips">' + hits.map(function (i) {
+              return '<button data-pick="' + i + '"' + (i === pi ? ' class="on"' : '') + '>' + esc(PATS[i].chip) + '</button>';
+            }).join('') + '</div>';
+          });
+          list.innerHTML = html || '<p class="pnone">No pattern matches that. Try a simpler word, like “eat” or “where”.</p>';
+        }
+        draw();
+        $('pSearch').addEventListener('input', draw);
+        list.addEventListener('click', function (e) {
+          var b = e.target.closest('[data-pick]'); if (!b) return;
+          closeSheet(); choosePat(+b.dataset.pick);
+        });
+        var on = list.querySelector('.on'); if (on) on.scrollIntoView({ block: 'center' });
+      });
+  }
   function renderSent() {
     if (!PATS.length) return;
     if ((S.pat || 0) >= PATS.length) S.pat = 0;
     var pi = S.pat || 0, p = PATS[pi], sel = selOf(pi);
-    $('pats').innerHTML = PATS.map(function (x, i) { return '<button data-pat="' + i + '"' + (i === pi ? ' class="on"' : '') + '>' + x.chip + '</button>'; }).join('');
+    var gi = GROUP_OF[pi], g = GROUPS[gi];
+    $('pats').innerHTML = '<button class="pnav" data-step="-1" aria-label="Previous pattern">‹</button>' +
+      '<button class="pick" id="pPick" aria-label="Choose a pattern"><span><b>' + esc(p.chip) + '</b><small>' + g.icon + ' ' + esc(g.name) + ' · ' + (g.idx.indexOf(pi) + 1) + ' of ' + g.idx.length + '</small></span><i>▾</i></button>' +
+      '<button class="pnav" data-step="1" aria-label="Next pattern">›</button>';
     var words = sentTokens().map(function (t) {
       var w = WMAP[t.th];
       return '<span class="sw' + (t.slot ? ' slot' : '') + '" data-word="' + t.th + '"><span class="t th">' + t.th + '</span><span class="r">' + (w ? romHtml(w) : '') + '</span></span>';
@@ -354,9 +408,9 @@
       '<button class="splay" id="sPlay" aria-label="Play sentence">▶</button></div></div>';
     var slots = Object.keys(p.slots).map(function (name) {
       var opts = slotOpts(p, name, sel), cur = Math.min(sel[name] || 0, opts.length - 1);
-      return '<div class="slbl">' + slotLabel(p, name, sel) + '</div><div class="sopts">' + opts.map(function (o, i) {
+      return '<div class="slbl">' + cap(slotLabel(p, name, sel)) + '</div><div class="sopts">' + opts.map(function (o, i) {
         var rom = o[0] ? o[0].split(' ').map(function (x) { var w = WMAP[x]; return w ? romHtml(w) : ''; }).join(' ') : '';
-        return '<button data-slot="' + name + '" data-opt="' + i + '"' + (i === cur ? ' class="sel"' : '') + '><span class="th">' + (o[0] ? o[0].replace(/ /g, '') : '—') + '</span><small>' + (rom || '&nbsp;') + '</small><em>' + o[1] + '</em></button>';
+        return '<button data-slot="' + name + '" data-opt="' + i + '" class="' + (i === cur ? 'sel' : '') + (((o[0] || '').replace(/ /g, '').length > 9 || (o[0] || '').split(' ').map(function (x) { return WMAP[x] ? WMAP[x].rm : ''; }).join(' ').length > 9) ? ' wide' : '') + '"><span class="th">' + (o[0] ? o[0].replace(/ /g, '') : '—') + '</span><small>' + (rom || '&nbsp;') + '</small><em>' + o[1] + '</em></button>';
       }).join('') + '</div>';
     }).join('');
     $('sbody').innerHTML = card + slots;
@@ -364,7 +418,11 @@
   function sentChanged() { save(); renderSent(); if (S.auto) speak(sentThai(), 'th-TH'); }
   $('view-sent').addEventListener('click', function (e) {
     var b;
-    if ((b = e.target.closest('[data-pat]'))) { S.pat = +b.dataset.pat; save(); renderSent(); $('sbody').scrollTop = 0; if (S.auto) speak(sentThai(), 'th-TH'); return; }
+    if ((b = e.target.closest('[data-step]'))) {
+      var k = ORDER.indexOf(S.pat || 0) + +b.dataset.step;
+      return choosePat(ORDER[(k + ORDER.length) % ORDER.length]);
+    }
+    if (e.target.closest('#pPick')) return openPicker();
     if ((b = e.target.closest('[data-slot]'))) {
       var p = PATS[S.pat || 0], sel = selOf(S.pat || 0), name = b.dataset.slot;
       sel[name] = +b.dataset.opt;
@@ -396,10 +454,13 @@
   var UPD = plug('AppUpdate'), info = null, remote = null;
   var BASE = 'https://raw.githubusercontent.com/isco23-coder/thai-volab-flashcards/claude/affectionate-franklin-jn313o/releases/';
   function sheet(html, wire) {
-    $('panel').innerHTML = html; $('sheet').hidden = false;
+    $('panel').className = 'panel'; $('panel').innerHTML = html; $('sheet').hidden = false;
     if (wire) wire($('panel'));
   }
   function closeSheet() { $('sheet').hidden = true; }
+  $('sheet').addEventListener('click', function (e) {
+    if (e.target === $('sheet') && $('panel').classList.contains('picker')) closeSheet();
+  });
   async function loadInfo() {
     if (UPD) { try { info = await UPD.getInfo(); } catch (e) {} }
     return info;

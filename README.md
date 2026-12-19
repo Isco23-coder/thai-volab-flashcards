@@ -5,7 +5,7 @@ Android flashcard app for everyday Thai vocabulary, with tones front and centre.
 - **1,052 everyday words** in 29 topics (greetings, food, numbers, getting around, shopping, body, family, time, ...). No daily limit: study as many as you like.
 - **Tone-aware cards**: every syllable is coloured by tone (mid / low / falling / high / rising) with a pitch-contour icon and tone marks in the romanization (à low, â falling, á high, ǎ rising, no mark = mid).
 - **Swipe** right for "got it", left for "still learning". Spaced repetition brings words back at growing intervals.
-- **Sentences**: pick a pattern (I want…, Where is…?, Do you have…?, How much…?, I need…, How do I get to…?, I lost…, It hurts… and 27 more; 35 in total), tap words to fill the gaps and hear the full sentence. A ♂ ครับ / ♀ ค่ะ switch matches your speech. Patterns live in `www/sentences.js`.
+- **Sentences**: pick a pattern with ‹ › or tap its title to see them all, grouped by situation, with search (I want…, Where is…?, Do you have…?, How much…?, I need…, How do I get to…?, I lost…, It hurts… and 27 more; 35 in total), tap words to fill the gaps and hear the full sentence. A ♂ ครับ / ♀ ค่ะ switch matches your speech. Patterns live in `www/sentences.js`.
 - **Listen** mode plays words aloud (Thai, then optionally the English), for shadowing.
 - **Topics**: study or browse a topic, search all words, tap to hear.
 - Sound uses Android's built-in text-to-speech (native plugin). If a card is silent, tap the message that appears to install the Thai voice, or go to Android Settings > Text-to-speech > install Thai.

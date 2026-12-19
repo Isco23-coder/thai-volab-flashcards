@@ -22,6 +22,12 @@ for (const p of ctx.window.PATTERNS) {
   }
   if (!/\{/.test(p.en)) missing.add(`(no slots in English of "${p.chip}")`);
 }
-console.log(`${n} sentence patterns checked`);
+const seen = {};
+for (const g of ctx.window.PAT_GROUPS || []) for (const c of g.chips) {
+  if (!ctx.window.PATTERNS.some(x => x.chip === c)) missing.add(`(group "${g.name}" names unknown pattern "${c}")`);
+  if (seen[c]) missing.add(`(pattern "${c}" is in two groups)`); seen[c] = 1;
+}
+for (const x of ctx.window.PATTERNS) if (!seen[x.chip]) missing.add(`(pattern "${x.chip}" is in no group)`);
+console.log(`${n} sentence patterns checked, ${(ctx.window.PAT_GROUPS || []).length} groups`);
 if (missing.size) { console.log('MISSING from deck: ' + [...missing].join(', ')); process.exit(1); }
 console.log('all sentence words are in the deck');

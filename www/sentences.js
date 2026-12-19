@@ -289,3 +289,14 @@ window.PATTERNS = [
     }
   }
 ];
+
+// Situations for the pattern picker. Every chip above appears in exactly one group
+// (tools/check_sentences.js verifies this); ‹ › in the app steps through them in this order.
+window.PAT_GROUPS = [
+  { name: 'Meeting people', icon: '👋', chips: ['Nice to meet…', "I'm from…", 'I study / work…', 'Can you speak…?', 'I am / am not…', 'I like…'] },
+  { name: 'Food & shops', icon: '🍜', chips: ['I want…', 'Can I have…?', "I'll have…", 'Please don’t add…', 'Do you have…?', 'How much…?', 'Is it…or…?', 'A bit too…'] },
+  { name: 'Getting around', icon: '🚕', chips: ['Where is…?', 'Is there…nearby?', 'How do I get to…?', 'Take me to… (taxi)', "I'm going…", "I'm looking for…"] },
+  { name: 'Time & plans', icon: '⏰', chips: ['What time…?', 'When…?', 'Have you…yet?', 'I already…', "Let's…"] },
+  { name: 'Help & problems', icon: '🆘', chips: ['I lost…', 'It hurts…', 'I need…', 'Could you…?', 'Don’t…'] },
+  { name: 'Everyday', icon: '💬', chips: ['I have…', 'I can / can’t…', 'Can I…?', 'It’s very…', 'Is it…?'] }
+];
