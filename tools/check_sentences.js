@@ -8,7 +8,7 @@ vm.runInNewContext(fs.readFileSync(path.join(root, 'www/sentences.js'), 'utf8'),
 const deck = new Set(ctx.window.WORDS.map(w => w.th));
 const extra = ['ผม', 'ฉัน', 'ครับ', 'ค่ะ', 'คะ'];
 const missing = new Set();
-const need = t => t.split(' ').forEach(x => { if (!deck.has(x)) missing.add(x); });
+const need = t => t.split(' ').forEach(x => { if (x && !deck.has(x)) missing.add(x); });
 extra.forEach(need);
 let n = 0;
 for (const p of ctx.window.PATTERNS) {

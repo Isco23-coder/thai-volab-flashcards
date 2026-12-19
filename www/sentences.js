@@ -132,5 +132,160 @@ window.PATTERNS = [
     slots: {
       adj: { label: 'DESCRIBE', opts: [['เผ็ด', 'spicy'], ['ไกล', 'far'], ['แพง', 'expensive'], ['อร่อย', 'delicious'], ['ร้อน', 'hot'], ['ยาก', 'difficult'], ['ใกล้', 'near']] }
     }
+  },
+  {
+    chip: 'I am / am not…', en: 'I {neg} {state}.',
+    parts: ['@S', { s: 'neg' }, { s: 'state' }, '@P'],
+    slots: {
+      neg: { label: 'YES / NOT', opts: [['', 'am'], ['ไม่', 'am not']] },
+      state: { label: 'HOW YOU FEEL', opts: [['หิว', 'hungry'], ['อิ่ม', 'full'], ['เหนื่อย', 'tired'], ['ง่วง', 'sleepy'], ['ป่วย', 'sick'], ['ดีใจ', 'happy'], ['หนาว', 'cold'], ['ร้อน', 'hot'], ['ยุ่ง', 'busy'], ['ว่าง', 'free'], ['แน่ใจ', 'sure']] }
+    }
+  },
+  {
+    chip: 'I need…', en: 'I need {thing}.',
+    parts: ['@S', 'ต้องการ', { s: 'thing' }, '@P'],
+    slots: {
+      thing: { label: 'WHAT', opts: [['ยา', 'medicine'], ['หมอ', 'a doctor'], ['แท็กซี่', 'a taxi'], ['ห้องพัก', 'a room'], ['เวลา', 'time'], ['ถุง', 'a bag'], ['เงินทอน', 'change']] }
+    }
+  },
+  {
+    chip: "I'll have…", en: "I'll have {num} {cls} {item}.",
+    parts: ['เอา', { s: 'item' }, { s: 'num' }, { s: 'cls' }, '@P'],
+    slots: {
+      item: { label: 'ORDER', opts: [['กาแฟ', 'coffee'], ['ชา', 'tea'], ['น้ำ', 'water'], ['เบียร์', 'beer'], ['ข้าวผัด', 'fried rice'], ['ส้มตำ', 'papaya salad'], ['ก๋วยเตี๋ยว', 'noodles']] },
+      num: { label: 'HOW MANY', opts: [['หนึ่ง', 'one'], ['สอง', 'two'], ['สาม', 'three']] },
+      cls: {
+        by: 'item', labels: {},
+        opts: {
+          'กาแฟ': [['แก้ว', 'glass(es) of']], 'ชา': [['แก้ว', 'glass(es) of']], 'น้ำ': [['ขวด', 'bottle(s) of']], 'เบียร์': [['ขวด', 'bottle(s) of']],
+          'ข้าวผัด': [['จาน', 'plate(s) of']], 'ส้มตำ': [['จาน', 'plate(s) of']], 'ก๋วยเตี๋ยว': [['ชาม', 'bowl(s) of']]
+        }
+      }
+    }
+  },
+  {
+    chip: 'Is there…nearby?', en: 'Is there {place} around here?', q: true,
+    parts: ['แถวนี้', 'มี', { s: 'place' }, 'ไหม', '@P'],
+    slots: {
+      place: { label: 'PLACE', opts: [['ร้านขายยา', 'a pharmacy'], ['ร้านอาหาร', 'a restaurant'], ['ธนาคาร', 'a bank'], ['ตู้เอทีเอ็ม', 'an ATM'], ['ห้องน้ำ', 'a toilet'], ['ร้านสะดวกซื้อ', 'a convenience store'], ['โรงแรม', 'a hotel']] }
+    }
+  },
+  {
+    chip: 'How do I get to…?', en: 'How do I get to {place}?', q: true,
+    parts: ['ไป', { s: 'place' }, 'ยังไง', '@P'],
+    slots: {
+      place: { label: 'PLACE', opts: [['สถานี', 'the station'], ['สนามบิน', 'the airport'], ['ตลาด', 'the market'], ['ทะเล', 'the sea'], ['โรงแรม', 'the hotel'], ['โรงพยาบาล', 'the hospital']] }
+    }
+  },
+  {
+    chip: 'Take me to… (taxi)', en: 'To {place}, please.',
+    parts: ['ไป', { s: 'place' }, '@P'],
+    slots: {
+      place: { label: 'PLACE', opts: [['สนามบิน', 'the airport'], ['สถานี', 'the station'], ['โรงแรม', 'the hotel'], ['ห้าง', 'the mall'], ['โรงพยาบาล', 'the hospital'], ['ตลาด', 'the market']] }
+    }
+  },
+  {
+    chip: 'What time…?', en: 'What time does {thing} {act}?', q: true,
+    parts: [{ s: 'thing' }, { s: 'act' }, 'กี่โมง', '@P'],
+    slots: {
+      thing: { label: 'WHAT', opts: [['ร้าน', 'the shop'], ['ห้าง', 'the mall'], ['ตลาด', 'the market'], ['ธนาคาร', 'the bank'], ['ร้านอาหาร', 'the restaurant']] },
+      act: { label: 'OPEN / CLOSE', opts: [['เปิด', 'open'], ['ปิด', 'close']] }
+    }
+  },
+  {
+    chip: 'When…?', en: 'When {act}?', q: true,
+    parts: [{ s: 'act' }, 'เมื่อไหร่', '@P'],
+    slots: {
+      act: { label: 'WHAT', opts: [['ถึง', 'do we arrive'], ['ไป', 'are we going'], ['กลับ', 'are you going back'], ['เริ่ม', 'does it start'], ['เสร็จ', 'will it be finished']] }
+    }
+  },
+  {
+    chip: "I'm from…", en: "I'm from {country}.",
+    parts: ['@S', 'มา', 'จาก', { s: 'country' }, '@P'],
+    slots: {
+      country: { label: 'COUNTRY', opts: [['พม่า', 'Myanmar'], ['จีน', 'China'], ['ญี่ปุ่น', 'Japan'], ['เกาหลี', 'Korea'], ['ลาว', 'Laos'], ['เวียดนาม', 'Vietnam'], ['อินเดีย', 'India'], ['อเมริกา', 'America'], ['อังกฤษ', 'England']] }
+    }
+  },
+  {
+    chip: 'Can you speak…?', en: 'Can you speak {lang}?', q: true,
+    parts: ['คุณ', 'พูด', 'ภาษา', { s: 'lang' }, 'ได้', 'ไหม', '@P'],
+    slots: {
+      lang: { label: 'LANGUAGE', opts: [['อังกฤษ', 'English'], ['ไทย', 'Thai'], ['จีน', 'Chinese'], ['ญี่ปุ่น', 'Japanese'], ['พม่า', 'Burmese'], ['เกาหลี', 'Korean']] }
+    }
+  },
+  {
+    chip: 'Can I…?', en: 'Can I {act}?', q: true,
+    parts: [{ s: 'act' }, 'ได้', 'ไหม', '@P'],
+    slots: {
+      act: { label: 'ACTION', opts: [['ลอง', 'try it'], ['จ่าย ด้วย บัตร', 'pay by card'], ['ถ่ายรูป', 'take a photo'], ['เข้า', 'come in'], ['จอด รถ', 'park'], ['นั่ง', 'sit down']] }
+    }
+  },
+  {
+    chip: "I'm looking for…", en: "I'm looking for {thing}.",
+    parts: ['@S', 'หา', { s: 'thing' }, 'อยู่', '@P'],
+    slots: {
+      thing: { label: 'WHAT', opts: [['ห้องน้ำ', 'the toilet'], ['กระเป๋าเงิน', 'my wallet'], ['กุญแจ', 'my keys'], ['มือถือ', 'my phone'], ['ที่พัก', 'a place to stay'], ['งาน', 'a job']] }
+    }
+  },
+  {
+    chip: 'I lost…', en: 'I lost {thing}.',
+    parts: ['@S', 'ทำ', { s: 'thing' }, 'หาย', '@P'],
+    slots: {
+      thing: { label: 'WHAT', opts: [['กระเป๋าเงิน', 'my wallet'], ['มือถือ', 'my phone'], ['กุญแจ', 'my keys'], ['หนังสือเดินทาง', 'my passport'], ['บัตร', 'my card']] }
+    }
+  },
+  {
+    chip: 'It hurts…', en: 'I have {body}.',
+    parts: ['@S', 'ปวด', { s: 'body' }, '@P'],
+    slots: {
+      body: { label: 'WHERE', opts: [['หัว', 'a headache'], ['ท้อง', 'a stomachache'], ['ฟัน', 'a toothache'], ['หลัง', 'back pain'], ['ขา', 'a sore leg']] }
+    }
+  },
+  {
+    chip: 'A bit too…', en: "It's a bit too {adj}.",
+    parts: [{ s: 'adj' }, 'ไป', 'หน่อย', '@P'],
+    slots: {
+      adj: { label: 'DESCRIBE', opts: [['แพง', 'expensive'], ['เผ็ด', 'spicy'], ['หวาน', 'sweet'], ['ใหญ่', 'big'], ['เล็ก', 'small'], ['ไกล', 'far'], ['ร้อน', 'hot']] }
+    }
+  },
+  {
+    chip: 'I already…', en: "I've already {act}.",
+    parts: ['@S', { s: 'act' }, 'แล้ว', '@P'],
+    slots: {
+      act: { label: 'ACTION', opts: [['กิน ข้าว', 'eaten'], ['จ่าย เงิน', 'paid'], ['จอง', 'booked'], ['ถึง', 'arrived'], ['เสร็จ', 'finished']] }
+    }
+  },
+  {
+    chip: 'Is it…or…?', en: 'Is it {a} or {b}?', q: true,
+    parts: [{ s: 'a' }, 'หรือ', { s: 'b' }, '@P'],
+    slots: {
+      a: { label: 'FIRST', opts: [['ร้อน', 'hot'], ['เผ็ด', 'spicy'], ['ใกล้', 'near'], ['ถูก', 'cheap'], ['ใหม่', 'new']] },
+      b: {
+        by: 'a', labels: {},
+        opts: { 'ร้อน': [['เย็น', 'cold']], 'เผ็ด': [['ไม่เผ็ด', 'not spicy']], 'ใกล้': [['ไกล', 'far']], 'ถูก': [['แพง', 'expensive']], 'ใหม่': [['เก่า', 'old']] }
+      }
+    }
+  },
+  {
+    chip: 'Please don’t add…', en: "Please don't add {thing}.",
+    parts: ['ไม่ใส่', { s: 'thing' }, '@P'],
+    slots: {
+      thing: { label: 'INGREDIENT', opts: [['พริก', 'chili'], ['น้ำตาล', 'sugar'], ['น้ำแข็ง', 'ice'], ['ผักชี', 'coriander'], ['กระเทียม', 'garlic'], ['หมู', 'pork'], ['ถั่ว', 'peanuts']] }
+    }
+  },
+  {
+    chip: 'I study / work…', en: 'I {act} {where}.',
+    parts: ['@S', { s: 'act' }, 'ที่', { s: 'where' }, '@P'],
+    slots: {
+      act: { label: 'WHAT', opts: [['ทำงาน', 'work'], ['เรียน', 'study'], ['อยู่', 'live']] },
+      where: { label: 'WHERE', opts: [['กรุงเทพ', 'in Bangkok'], ['เชียงใหม่', 'in Chiang Mai'], ['ภูเก็ต', 'in Phuket'], ['บริษัท', 'at a company'], ['โรงเรียน', 'at a school'], ['โรงแรม', 'at a hotel'], ['ร้านอาหาร', 'at a restaurant']] }
+    }
+  },
+  {
+    chip: 'Nice to meet…', en: '{greet}',
+    parts: [{ s: 'greet' }, '@P'],
+    slots: {
+      greet: { label: 'SAY', opts: [['สวัสดี', 'Hello.'], ['ยินดีที่ได้รู้จัก', 'Nice to meet you.'], ['ขอบคุณ', 'Thank you.'], ['ขอโทษ', 'Sorry.'], ['ไม่เป็นไร', "It's okay."], ['ลาก่อน', 'Goodbye.']] }
+    }
   }
 ];

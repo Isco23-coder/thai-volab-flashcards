@@ -74,6 +74,8 @@
 ยัง/ไง|yang-ngai|how (casual)
 เท่า/ไหร่|thâo-rài|how much
 กี่|gìi|how many
+กี่/โมง|gìi-moong|what time?
+แถว/นี้|thǎew-níi|around here
 ไหน|nǎi|which
 นี่|nîi|this (one)
 นั่น|nân|that (one)
@@ -706,6 +708,10 @@
 อ/เม/ริ/กา|à-mee-rí-gaa|America
 ลาว|laao|Laos
 เวียด/นาม|wîat-naam|Vietnam
+พ/ม่า|phá-mâa|Myanmar (Burma)
+อิน/เดีย|in-dia|India
+*อังกฤษ|ang-grìt|England / English
+ร้าน|ráan|shop / store
 # Shopping & money
 ลด|lót|reduce / discount
 ลด/รา/คา|lót-raa-khaa|discount

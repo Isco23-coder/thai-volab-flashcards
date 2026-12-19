@@ -266,7 +266,7 @@
         '<div class="bar"><i style="width:' + (c[i].k / c[i].n * 100) + '%"></i></div><div class="b"><button class="p" data-study="' + i + '">Study</button><button data-browse="' + i + '">Browse</button></div></div>';
     });
     var about = '<div class="about"><h4>ABOUT THIS APP</h4><div class="v">Thai Vocab v' + (info ? info.versionName : window.APP_VERSION + (NATIVE ? '' : ' (web)')) + '</div><div class="b"><button id="chkUpd">Check for updates</button><button id="tstSnd">Test sound</button></div></div>';
-    $('topicsBody').innerHTML = guide + '<div class="cats">' + rows + '</div>' + about;
+    $('topicsBody').innerHTML = about + guide + '<div class="cats">' + rows + '</div>';
     $('chkUpd').onclick = function () { checkUpdate(true); };
     $('tstSnd').onclick = soundTest;
   }
@@ -330,7 +330,7 @@
         var prev = out.length ? out[out.length - 1].th : '';
         out.push({ th: S.gender === 'f' ? ((p.q || prev === 'นะ') ? 'คะ' : 'ค่ะ') : 'ครับ' });
       } else if (typeof part === 'string') part.split(' ').forEach(function (x) { out.push({ th: x }); });
-      else pick(p, part.s, sel)[0].split(' ').forEach(function (x) { out.push({ th: x, slot: true }); });
+      else pick(p, part.s, sel)[0].split(' ').forEach(function (x) { if (x) out.push({ th: x, slot: true }); });
     });
     return out;
   }
@@ -355,8 +355,8 @@
     var slots = Object.keys(p.slots).map(function (name) {
       var opts = slotOpts(p, name, sel), cur = Math.min(sel[name] || 0, opts.length - 1);
       return '<div class="slbl">' + slotLabel(p, name, sel) + '</div><div class="sopts">' + opts.map(function (o, i) {
-        var rom = o[0].split(' ').map(function (x) { var w = WMAP[x]; return w ? romHtml(w) : ''; }).join(' ');
-        return '<button data-slot="' + name + '" data-opt="' + i + '"' + (i === cur ? ' class="sel"' : '') + '><span class="th">' + o[0].replace(/ /g, '') + '</span><small>' + rom + '</small><em>' + o[1] + '</em></button>';
+        var rom = o[0] ? o[0].split(' ').map(function (x) { var w = WMAP[x]; return w ? romHtml(w) : ''; }).join(' ') : '';
+        return '<button data-slot="' + name + '" data-opt="' + i + '"' + (i === cur ? ' class="sel"' : '') + '><span class="th">' + (o[0] ? o[0].replace(/ /g, '') : '—') + '</span><small>' + (rom || '&nbsp;') + '</small><em>' + o[1] + '</em></button>';
       }).join('') + '</div>';
     }).join('');
     $('sbody').innerHTML = card + slots;
@@ -414,10 +414,10 @@
     } catch (e) { if (manual) toast('Could not reach the update server. Check your internet.'); return; }
     S.lastCheck = Date.now(); save();
     if (remote.versionCode > info.versionCode) {
-      $('updBtn').hidden = false;
-      if (manual) offerUpdate(); else toast('Update available: v' + remote.versionName + '. Tap "Update".');
+      updChip();
+      if (manual) offerUpdate(); else toast('Update available: v' + remote.versionName + '. Tap the green button at the top.');
     } else {
-      $('updBtn').hidden = true;
+      updChip();
       if (manual) toast("You're up to date (v" + info.versionName + ")");
     }
   }
@@ -453,7 +453,15 @@
       sheet('<h3>Update failed</h3><p>' + m + '</p><div class="btns"><button id="uLater">Close</button><button id="uGo" class="p">Try again</button></div>', function () { $('uLater').onclick = closeSheet; $('uGo').onclick = startUpdate; });
     } finally { if (h && h.remove) h.remove(); }
   }
-  $('updBtn').onclick = function () { if (remote) offerUpdate(); else checkUpdate(true); };
+  function updChip() {
+    var b = $('updBtn'), cur = info ? info.versionName : window.APP_VERSION;
+    var newer = remote && info && remote.versionCode > info.versionCode;
+    b.textContent = newer ? '⬆ Update' : 'v' + cur;
+    b.classList.toggle('upd', !!newer);
+  }
+  $('updBtn').onclick = function () {
+    if (remote && info && remote.versionCode > info.versionCode) offerUpdate(); else checkUpdate(true);
+  };
 
   async function soundTest() {
     var out = [];
@@ -479,6 +487,10 @@
 
   // ---------- go ----------
   renderHeader(); buildQueue(false); show('swipe');
-  loadInfo().then(function () { if (UPD && Date.now() - (S.lastCheck || 0) > 6 * 3600 * 1000) checkUpdate(false); });
+  updChip();
+  loadInfo().then(function () { updChip(); if (UPD) checkUpdate(false); });
+  document.addEventListener('visibilitychange', function () {
+    if (!document.hidden && UPD && Date.now() - (S.lastCheck || 0) > 60 * 1000) checkUpdate(false);
+  });
   if ('serviceWorker' in navigator && location.protocol.indexOf('http') === 0) navigator.serviceWorker.register('sw.js').catch(function () {});
 })();
