@@ -1087,3 +1087,188 @@
 *ตุลาคม|dtù-laa-khom|October
 *พฤศจิกายน|phrúet-sà-jì-gaa-yon|November
 *ธันวาคม|than-waa-khom|December
+# Thai dishes
+ข้าว/มัน/ไก่|khâao-man-gài|chicken rice
+ข้าว/ต้ม|khâao-dtôm|rice soup
+โจ๊ก|jóok|rice porridge (congee)
+กะ/เพรา|gà-phrao|holy basil
+ผัด/กะ/เพรา|phàt-gà-phrao|stir-fried holy basil
+ไข่/ดาว|khài-daao|fried egg
+ไข่/เจียว|khài-jiao|omelette
+แกง/เขียว/หวาน|gaeng-khǐao-wǎan|green curry
+ต้ม/ข่า/ไก่|dtôm-khàa-gài|chicken coconut soup
+ไก่/ทอด|gài-thâwt|fried chicken
+ไก่/ย่าง|gài-yâang|grilled chicken
+หมู/ปิ้ง|mǔu-bpîng|grilled pork skewers
+ลูก/ชิ้น|lûuk-chín|meatballs
+ข้าว/ขา/หมู|khâao-khǎa-mǔu|stewed pork leg on rice
+ข้าว/เหนียว/มะ/ม่วง|khâao-nǐao-má-mûang|mango sticky rice
+หมู/กระ/ทะ|mǔu-grà-thá|Thai BBQ hotpot
+ปลา/ทอด|bplaa-thâwt|fried fish
+กุ้ง/เผา|gûng-phǎo|grilled prawns
+กล้วย/ทอด|glûay-thâwt|fried banana
+*ขนมจีน|khà-nǒm-jiin|Thai rice noodles
+ปา/ท่อง/โก๋|bpaa-thâwng-gǒo|Thai doughnut sticks
+โร/ตี|roo-dtii|roti
+*ไอศกรีม|ai-sà-griim|ice cream
+*สลัด|sà-làt|salad
+ชา/นม|chaa-nom|milk tea
+ชา/เย็น|chaa-yen|Thai iced tea
+กา/แฟ/เย็น|gaa-fae-yen|iced coffee
+น้ำ/มะ/พร้าว|náam-má-phráao|coconut water
+เจ|jee|vegan (Thai-Chinese)
+*มังสวิรัติ|mang-sà-wí-rát|vegetarian
+ฮา/ลาล|haa-laan|halal
+ไม่/หวาน|mâi-wǎan|not sweet
+หวาน/น้อย|wǎan-náwy|less sweet
+ใส่/ถุง|sài-thǔng|in a bag (to go)
+กิน/ที่/นี่|gin-thîi-nîi|eat here
+# Around town
+*ไปรษณีย์|bprai-sà-nii|post office
+ส/ถาน/ทูต|sà-thǎan-thûut|embassy
+*สวนสาธารณะ|sǔan-sǎa-thaa-rá-ná|public park
+ร้าน/กา/แฟ|ráan-gaa-fae|café
+ร้าน/ตัด/ผม|ráan-dtàt-phǒm|hair salon
+ร้าน/ซัก/รีด|ráan-sák-rîit|laundry shop
+โรง/หนัง|roong-nǎng|cinema
+ยิม|yim|gym
+*ห้องสมุด|hâwng-sà-mùt|library
+*พิพิธภัณฑ์|phí-phít-thá-phan|museum
+*มหาวิทยาลัย|má-hǎa-wít-thá-yaa-lai|university
+*ตลาดนัด|dtà-làat-nát|weekend / pop-up market
+*สถานีตำรวจ|sà-thǎa-nii-dtam-rùat|police station
+ป้าย/รถ/เมล์|bpâai-rót-mee|bus stop
+ตรง/ข้าม|dtrong-khâam|opposite
+ติด/กับ|dtìt-gàp|next to
+มุม|mum|corner
+หัว/มุม|hǔa-mum|at the corner
+เหนือ|nǔea|north
+ใต้|dtâi|south / under
+ตะ/วัน/ออก|dtà-wan-àwk|east
+ตะ/วัน/ตก|dtà-wan-dtòk|west
+ไฟ/เขียว|fai-khǐao|green light
+ทาง/ม้า/ลาย|thaang-máa-laai|zebra crossing
+*วินมอไซ|win-maw-sai|motorbike taxi
+*มอเตอร์ไซค์|maw-dtoe-sai|motorbike
+สอง/แถว|sǎawng-thǎew|songthaew (shared pickup)
+ตุ๊ก/ตุ๊ก|dtúk-dtúk|tuk-tuk
+รถ/ตู้|rót-dtûu|minivan
+# Health & doctor
+หมอ/ฟัน|mǎw-fan|dentist
+ปวด/ฟัน|bpùat-fan|toothache
+ยา/แก้/ปวด|yaa-gâe-bpùat|painkiller
+ฉีด/ยา|chìit-yaa|injection
+ผื่น|phùuen|rash
+คัน|khan|itchy
+ท้อง/ผูก|tháwng-phùuk|constipated
+นอน/ไม่/หลับ|nawn-mâi-làp|can't sleep
+บวม|buam|swollen
+ความ/ดัน|khwaam-dan|blood pressure
+เบา/หวาน|bao-wǎan|diabetes
+ยุง/กัด|yung-gàt|mosquito bite
+หาย/ใจ|hǎai-jai|breathe
+อา/เจียน|aa-jian|vomit
+ตรวจ|dtrùat|check / examine
+ใบ/สั่ง/ยา|bai-sàng-yaa|prescription
+ประ/กัน|bprà-gan|insurance
+*อุบัติเหตุ|ù-bàt-dtì-hèet|accident
+แพ้/ยา|pháe-yaa|allergic to medicine
+เป็น/ลม|bpen-lom|faint
+ไข้/สูง|khâi-sǔung|high fever
+# Feelings
+เหงา|ngǎo|lonely
+มี/ความ/สุข|mii-khwaam-sùk|happy
+กัง/วล|gang-won|worried
+สน/ใจ|sǒn-jai|interested
+ประ/ทับ/ใจ|bprà-tháp-jai|impressed
+ผิด/หวัง|phìt-wǎng|disappointed
+*ภูมิใจ|phuum-jai|proud
+อิจ/ฉา|ìt-chǎa|jealous
+หึง|hǔeng|jealous (in love)
+สับ/สน|sàp-sǒn|confused
+หงุด/หงิด|ngùt-ngìt|grumpy
+โล่ง/ใจ|lôong-jai|relieved
+ซึ้ง|súeng|touched / moved
+อึด/อัด|ùet-àt|uncomfortable / stuffy
+ท้อ|tháw|discouraged
+มั่น/ใจ|mân-jai|confident
+กล้า|glâa|brave
+รู้/สึก|rúu-sùek|feel
+# More small words
+เพิ่ง|phôeng|just (a moment ago)
+เกือบ|gùeap|almost
+ประ/มาณ|bprà-maan|about / around
+หลัง/จาก|lǎng-jàak|after
+ตั้ง/แต่|dtâng-dtàe|since
+จน/ถึง|jon-thǔeng|until
+สำ/หรับ|sǎm-ràp|for
+เกี่ยว/กับ|gìao-gàp|about (a topic)
+ค่อน/ข้าง|khâwn-khâang|rather / quite
+ที่/สุด|thîi-sùt|the most
+กว่า|gwàa|more than
+พอ/ดี|phaw-dii|just right
+*ก็ได้|gâw-dâai|either is fine / OK then
+เลย|loei|at all / really
+หรือ/ยัง|rǔe-yang|yet? (or not yet)
+แบบ/นี้|bàep-níi|like this
+แบบ/ไหน|bàep-nǎi|which kind
+อัน/ไหน|an-nǎi|which one
+ของ/ใคร|khǎwng-khrai|whose
+ทัน/ที|than-thii|immediately
+นาน|naan|long (time)
+นาน/แล้ว|naan-láew|a long time ago
+ทั้ง/วัน|tháng-wan|all day
+คง|khong|probably
+ยิ่ง|yîng|even more
+เท่า/กัน|thâo-gan|equal / the same amount
+แทน|thaen|instead
+ดัง/นั้น|dang-nán|so / therefore
+# More time words
+ปี/หน้า|bpii-nâa|next year
+เดือน/หน้า|duean-nâa|next month
+เดือน/ที่/แล้ว|duean-thîi-láew|last month
+อา/ทิตย์/ที่/แล้ว|aa-thít-thîi-láew|last week
+มะ/รืน/นี้|má-ruen-níi|the day after tomorrow
+เมื่อ/วาน/ซืน|mûea-waan-suen|the day before yesterday
+ตอน/บ่าย|dtawn-bàai|in the afternoon
+ตอน/กลาง/คืน|dtawn-glaang-khuen|at night
+กลาง/วัน|glaang-wan|daytime
+*สุดสัปดาห์|sùt-sàp-daa|weekend
+ทุก/เช้า|thúk-cháao|every morning
+ทุก/คืน|thúk-khuen|every night
+โมง|moong|o'clock (daytime)
+ทุ่ม|thûm|o'clock (7–11 pm)
+ตี|dtii|o'clock (1–5 am)
+# Around the house
+ที่/นอน|thîi-nawn|mattress
+ผ้า/ม่าน|phâa-mâan|curtain
+กระ/จก|grà-jòk|mirror / glass
+ปลั๊ก|bplák|plug / socket
+หลอด/ไฟ|làwt-fai|light bulb
+*รีโมท|rii-mòot|remote control
+เครื่อง/ซัก/ผ้า|khrûeang-sák-phâa|washing machine
+ไม้/กวาด|máai-gwàat|broom
+ทิช/ชู|thít-chuu|tissue
+*ถังขยะ|thǎng-khà-yà|rubbish bin
+ห้อง/นั่ง/เล่น|hâwng-nâng-lên|living room
+ระ/เบียง|rá-biang|balcony
+หลัง/คา|lǎng-khaa|roof
+พื้น|phúuen|floor
+กำ/แพง|gam-phaeng|wall
+ไม้/แขวน/เสื้อ|máai-khwǎen-sûea|clothes hanger
+เครื่อง/ทำ/น้ำ/อุ่น|khrûeang-tham-náam-ùn|water heater
+ก๊อก/น้ำ|gáwk-náam|tap
+# Social phrases
+เป็น/ยัง/ไง/บ้าง|bpen-yang-ngai-bâang|how are things?
+ไป/ก่อน/นะ|bpai-gàwn-ná|I'm off now
+แล้ว/เจอ/กัน|láew-joe-gan|see you later
+ขอ/ให้/โชค/ดี|khǎw-hâi-chôok-dii|good luck
+ทำ/อะ/ไร/อยู่|tham-à-rai-yùu|what are you doing?
+ช่วย/ถ่าย/รูป/ให้/หน่อย|chûay-thàai-rûup-hâi-nàwy|could you take a photo for me?
+ฝาก/ด้วย|fàak-dûay|please look after it
+สู้|sûu|keep going! / don't give up
+เก่ง/จัง|gèng-jang|you're so good
+ไม่/ต้อง/ห่วง|mâi-dtâwng-hùang|don't worry
+อิ่ม/แล้ว|ìm-láew|I'm full
+เอา/ด้วย|ao-dûay|me too (I'll take one too)
+ตาม/ส/บาย|dtaam-sà-baai|make yourself at home
